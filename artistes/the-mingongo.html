@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Fally Ipupa | MMRDC Global Certifications</title>
+
+<link rel="stylesheet" href="../mmrdc-global-certifications.css">
+
+<style>
+    .certifications-table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+        margin-top: 30px;
+    }
+
+    .certifications-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: #ffffff;
+    }
+
+    .certifications-table th,
+    .certifications-table td {
+        padding: 15px;
+        border: 1px solid #e5e5e5;
+        text-align: left;
+    }
+
+    .certifications-table th {
+        background: #55BFEF;
+        color: #ffffff;
+    }
+
+    .certifications-table tr:nth-child(even) {
+        background: #f7fbfd;
+    }
+
+    .certification-level {
+        font-weight: bold;
+        color: #d99a00;
+    }
+
+    .artist-page {
+        padding: 50px 0;
+    }
+</style>
+
+</head><body><header class="mm-header">
+    <div class="mm-container">
+        <a href="../mmrdc-global-certifications.html">
+            ← Retour aux artistes certifiés
+        </a>
+    </div>
+</header>
+
+<main class="mm-container artist-page">
+
+    <p class="mm-section-label">MMRDC GLOBAL CERTIFICATIONS</p>
+
+    <h1>THE MINGONGO</h1>
+
+    <p class="mm-section-intro">
+        Retrouvez les œuvres de The Mingongo ayant obtenu
+        une certification MMRDC Global Certifications.
+    </p>
+
+    <div class="certifications-table-wrapper">
+
+        <table class="certifications-table">
+
+            <thead>
+                <tr>
+                    <th>Nom de l'œuvre</th>
+                    <th>Type</th>
+                    <th>Certification</th>
+                    <th>Date de certification</th>
+                </tr>
+            </thead>
+
+            <tbody id="certificationsList">
+                <!-- Les certifications apparaîtront ici -->
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <p id="emptyMessage" class="empty-state">
+        Aucune certification publiée pour le moment.
+    </p>
+
+</main>
+
+<script>
+    // =====================================
+    // AJOUTER LES CERTIFICATIONS CI-DESSOUS
+    // =====================================
+
+  const certifications = [
+
+    {
+        title: "AU CLAIR DE LA LUNE",
+        type: "Single",
+        level: "OR",
+        date: "20/12/2026"
+    },
+
+];
+
+    // =====================================
+    // AFFICHAGE AUTOMATIQUE DU TABLEAU
+    // =====================================
+
+    const certificationsList =
+        document.getElementById("certificationsList");
+
+    const emptyMessage =
+        document.getElementById("emptyMessage");
+
+    if (certifications.length > 0) {
+
+        emptyMessage.style.display = "none";
+
+        certifications.forEach(certification => {
+
+            const row = document.createElement("tr");
+
+            const titleCell = document.createElement("td");
+            titleCell.textContent = certification.title;
+
+            const typeCell = document.createElement("td");
+            typeCell.textContent = certification.type;
+
+            const levelCell = document.createElement("td");
+            levelCell.textContent = certification.level;
+            levelCell.className = "certification-level";
+
+            const dateCell = document.createElement("td");
+            dateCell.textContent = certification.date;
+
+            row.appendChild(titleCell);
+            row.appendChild(typeCell);
+            row.appendChild(levelCell);
+            row.appendChild(dateCell);
+
+            certificationsList.appendChild(row);
+
+        });
+
+    }
+</script>
+
+</body>
+</html>
