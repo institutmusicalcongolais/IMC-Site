@@ -46,6 +46,50 @@ const certifiedArtists = [
     {
         name: "Transco Leopard",
         page: "artistes/transco-leopard.html"
+    },
+    {
+        name: "Gally Garvey",
+        page: "artistes/gally-garvey.html"
+    },
+    {
+        name: "Rj Kanierra",
+        page: "artistes/rj-kanierra.html"
+    },
+    {
+        name: "Mac Gayver",
+        page: "artistes/mac-gayver.html"
+    },
+    {
+        name: "Zakalara",
+        page: "artistes/zakalara.html"
+    },
+    {
+        name: "Négo Dimaria",
+        page: "artistes/nego-dimaria.html"
+    },
+    {
+        name: "Babydaiz",
+        page: "artistes/babydaiz.html"
+    },
+    {
+        name: "Innoss'B",
+        page: "artistes/innossb.html"
+    },
+    {
+        name: "Samarino",
+        page: "artistes/samarino.html"
+    },
+    {
+        name: "Bantu B",
+        page: "artistes/bantub.html"
+    },
+    {
+        name: "Rebo",
+        page: "artistes/rebo.html"
+    },
+    {
+        name: "Bazzarba",
+        page: "artistes/bazzarba.html"
     }
 ];
 
