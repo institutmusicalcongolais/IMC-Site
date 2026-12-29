@@ -90,6 +90,22 @@ const certifiedArtists = [
     {
         name: "Bazzarba",
         page: "artistes/bazzarba.html"
+    },
+    {
+        name: "Dj YT",
+        page: "artistes/dj-yt.html"
+    },
+    {
+        name: "Yuma",
+        page: "artistes/yuma-yeyo.html"
+    },
+    {
+        name: "JB Mpiana",
+        page: "artistes/jb-mpiana.html"
+    },
+    {
+        name: "Bazzarba",
+        page: "artistes/bazzarba.html"
     }
 ];
 
