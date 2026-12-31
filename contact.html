@@ -1,72 +1,134 @@
-<!DOCTYPE html>
-<html lang="fr">
-<head>
+<!DOCTYPE html><html lang="fr">
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Institut Musical Congolais</title>
 
-    <title>Contact — Institut Musical Congolais</title>
+<meta name="description" content="Contactez l'Institut Musical Congolais par e-mail ou sur nos réseaux sociaux.">
 
-    <meta
-        name="description"
-        content="Contactez l'Institut Musical Congolais."
-    >
+<link rel="stylesheet" href="contact.css">
 
-    <link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-<body>
+</head><body><!-- HEADER -->
 
+<header class="header">
 
-<!-- =========================================================
-     PAGE CONTACT
-========================================================= -->
+    <a href="index.html" class="logo">
+        <img src="images/logo-imc.png" alt="Logo IMC">
+    </a>
 
-<main class="contact-page">
+    <nav class="navigation" id="navigation">
 
-    <div class="contact-container">
+        <a href="index.html">Accueil</a>
+        <a href="top-albums.html">Top Albums</a>
+        <a href="top-titres.html">Top Titres</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="a-propos.html">À propos</a>
 
+    </nav>
 
-        <!-- LOGO -->
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
 
-        <a href="index.html" class="contact-logo">
+        <span></span>
+        <span></span>
+        <span></span>
 
-            <img
-                src="logo-imc.png"
-                alt="Institut Musical Congolais"
-            >
+    </button>
 
-        </a>
-
-
-        <!-- TITRE -->
-
-        <span class="contact-label">
-            CONTACT
-        </span>
-
-        <h1>
-            Nous contacter
-        </h1>
+</header>
 
 
-        <!-- LIENS -->
+<main>
 
-        <div class="contact-links">
+    <!-- HERO CONTACT -->
+
+    <section class="contact-hero">
+
+        <div class="hero-content reveal">
+
+            <span class="hero-label">
+                RESTONS EN CONTACT
+            </span>
+
+            <h1>
+                Nous sommes
+                <span>à votre écoute.</span>
+            </h1>
+
+            <p>
+                Une question, une proposition ou un projet de collaboration ?
+                Retrouvez ici tous les moyens de contacter l'Institut
+                Musical Congolais.
+            </p>
+
+            <div class="hero-signature">
+                INSTITUT MUSICAL CONGOLAIS
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+
+            <div class="hero-circle circle-one"></div>
+            <div class="hero-circle circle-two"></div>
+
+            <div class="hero-imc">IMC</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-section">
+
+        <div class="section-heading reveal">
+
+            <span class="section-label">
+                NOS COORDONNÉES
+            </span>
+
+            <h2>
+                Prenons contact
+            </h2>
+
+            <p>
+                Choisissez le canal qui vous convient pour échanger
+                avec notre équipe.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
 
 
             <!-- E-MAIL -->
 
             <a
                 href="mailto:institutmusicalcongolais@gmail.com"
-                class="contact-card"
+                class="contact-card reveal"
             >
 
-                <span class="contact-icon">✉️</span>
+                <div class="contact-card-top">
+                    <span class="contact-icon email-icon">✉</span>
+                    <span class="contact-number">01</span>
+                </div>
 
-                <span>
-                    E-mail
+                <h3>E-mail</h3>
+
+                <p>
+                    Pour vos demandes d'information, propositions
+                    et collaborations.
+                </p>
+
+                <span class="contact-action">
+                    Nous écrire <b>→</b>
                 </span>
 
             </a>
@@ -76,15 +138,25 @@
 
             <a
                 href="https://www.facebook.com/share/1Dj3EvZy29/"
-                class="contact-card"
+                class="contact-card reveal"
                 target="_blank"
                 rel="noopener noreferrer"
             >
 
-                <span class="contact-icon">f</span>
+                <div class="contact-card-top">
+                    <span class="contact-icon facebook-icon">f</span>
+                    <span class="contact-number">02</span>
+                </div>
 
-                <span>
-                    Facebook
+                <h3>Facebook</h3>
+
+                <p>
+                    Retrouvez nos publications, annonces
+                    et communications officielles.
+                </p>
+
+                <span class="contact-action">
+                    Nous suivre <b>→</b>
                 </span>
 
             </a>
@@ -94,15 +166,25 @@
 
             <a
                 href="https://www.instagram.com/imc_off01?stkn=MTNrY2s3eTlsYzJ4MA=="
-                class="contact-card"
+                class="contact-card reveal"
                 target="_blank"
                 rel="noopener noreferrer"
             >
 
-                <span class="contact-icon">◎</span>
+                <div class="contact-card-top">
+                    <span class="contact-icon instagram-icon">◎</span>
+                    <span class="contact-number">03</span>
+                </div>
 
-                <span>
-                    Instagram
+                <h3>Instagram</h3>
+
+                <p>
+                    Découvrez nos actualités et nos contenus
+                    autour de la musique congolaise.
+                </p>
+
+                <span class="contact-action">
+                    Nous suivre <b>→</b>
                 </span>
 
             </a>
@@ -112,48 +194,126 @@
 
             <a
                 href="https://x.com/IMC_off01"
-                class="contact-card"
+                class="contact-card reveal"
                 target="_blank"
                 rel="noopener noreferrer"
             >
 
-                <span class="contact-icon">𝕏</span>
+                <div class="contact-card-top">
+                    <span class="contact-icon x-icon">𝕏</span>
+                    <span class="contact-number">04</span>
+                </div>
 
-                <span>
-                    X
+                <h3>X</h3>
+
+                <p>
+                    Suivez nos communications et nos différentes
+                    annonces sur X.
+                </p>
+
+                <span class="contact-action">
+                    Nous suivre <b>→</b>
                 </span>
 
             </a>
 
+        </div>
+
+    </section>
+
+
+    <!-- MESSAGE FINAL -->
+
+    <section class="contact-message">
+
+        <div class="message-content reveal">
+
+            <span class="section-label">
+                INSTITUT MUSICAL CONGOLAIS
+            </span>
+
+            <h2>
+                Ensemble, valorisons
+                la musique congolaise.
+            </h2>
+
+            <p>
+                Chaque échange peut contribuer à faire avancer
+                notre vision pour l'industrie musicale congolaise.
+            </p>
+
+            <a href="mailto:institutmusicalcongolais@gmail.com" class="message-button">
+                Envoyer un e-mail <span>→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <img src="images/logo-imc.png" alt="Logo IMC">
+
+            <p>
+                Valoriser les performances qui façonnent
+                la musique congolaise.
+            </p>
+
+            <strong>MESURER. CERTIFIER. VALORISER.</strong>
+
+        </div>
+
+
+        <div class="footer-navigation">
+
+            <h3>Navigation</h3>
+
+            <a href="index.html">Accueil</a>
+            <a href="top-albums.html">Top Albums</a>
+            <a href="top-titres.html">Top Titres</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="a-propos.html">À propos</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <a href="mailto:institutmusicalcongolais@gmail.com">
+                Nous contacter
+            </a>
 
         </div>
 
     </div>
 
-</main>
 
+    <div class="footer-bottom">
 
+        <p>
+            © 2026 Institut Musical Congolais.
+            Tous droits réservés.
+        </p>
 
-<!-- =========================================================
-     BAS DE PAGE
-========================================================= -->
+        <span>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</span>
 
-<section class="bottom">
-
-    <div class="bottom-name">
-        INSTITUT MUSICAL CONGOLAIS
     </div>
 
-    <div class="bottom-motto">
-        Mesurer. Certifier. Valoriser.
-    </div>
+</footer>
 
-    <div class="copyright">
-        © 2026 Institut Musical Congolais
-    </div>
 
-</section>
-
+<script src="contact.js"></script>
 
 </body>
 </html>

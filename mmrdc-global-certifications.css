@@ -1,719 +1,945 @@
-/* =====================================
-   MMRDC GLOBAL CERTIFICATIONS
-   DESIGN GÉNÉRAL
-===================================== */
+:root {
+--black: #171717;
+--black-light: #202020;
+--black-card: #252525;
+--red: #F0000A;
+--red-dark: #C90009;
+--white: #FFFFFF;
+--gray: #A7A7A7;
+--gray-light: #E9E9E9;
+--gold: #D9A928;
+}
 
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+html {
+scroll-behavior: smooth;
+scroll-padding-top: 90px;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: #F7FBFD;
-    color: #263746;
-    line-height: 1.6;
+font-family: Arial, Helvetica, sans-serif;
+background: var(--black);
+color: var(--white);
+line-height: 1.7;
 }
 
-.mm-container {
-    width: 90%;
-    max-width: 1150px;
-    margin: auto;
+a {
+text-decoration: none;
 }
 
-
-/* =====================================
-   HEADER
-===================================== */
+/* HEADER */
 
 .mm-header {
-    width: 100%;
-    min-height: 85px;
-    padding: 15px 5%;
-    background: #ffffff;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+width: 100%;
+min-height: 85px;
+padding: 12px 6%;
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 25px;
+background: #111111;
+position: sticky;
+top: 0;
+z-index: 1000;
+border-bottom: 1px solid rgba(255,255,255,.07);
 }
 
 .mm-logo img {
-    width: 180px;
-    max-width: 45vw;
-    height: auto;
-    display: block;
+width: 145px;
+height: auto;
+display: block;
+}
+
+.mm-navigation {
+display: flex;
+align-items: center;
+gap: 22px;
+}
+
+.mm-navigation a {
+color: #CCCCCC;
+font-size: 12px;
+font-weight: 700;
+transition: color .3s;
+}
+
+.mm-navigation a:hover {
+color: var(--red);
 }
 
 .back-button {
-    text-decoration: none;
-    color: #263746;
-    border: 1px solid #55BFEF;
-    padding: 10px 18px;
-    border-radius: 5px;
-    font-size: 12px;
-    font-weight: bold;
-    transition: 0.3s;
+display: inline-block;
+padding: 11px 16px;
+color: var(--white);
+border: 1px solid var(--red);
+font-size: 10px;
+font-weight: 800;
+letter-spacing: .5px;
+transition: .3s;
+white-space: nowrap;
 }
 
 .back-button:hover {
-    background: #55BFEF;
-    color: #ffffff;
+background: var(--red);
 }
 
+.menu-toggle {
+display: none;
+background: none;
+border: none;
+cursor: pointer;
+}
 
-/* =====================================
-   SECTION HERO
-===================================== */
+.menu-toggle span {
+display: block;
+width: 25px;
+height: 3px;
+margin: 5px;
+background: white;
+border-radius: 3px;
+}
+
+/* CONTAINER */
+
+.mm-container {
+width: 88%;
+max-width: 1180px;
+margin: auto;
+}
+
+/* HERO */
 
 .mm-hero {
-    background: linear-gradient(135deg, #ffffff, #EAF7FD);
-    text-align: center;
-    padding: 100px 20px 90px;
+min-height: 560px;
+position: relative;
+overflow: hidden;
+display: flex;
+align-items: center;
+padding: 90px 0;
+background:
+radial-gradient(circle at 85% 30%, rgba(240,0,10,.13), transparent 27%),
+linear-gradient(135deg, #171717, #202020);
 }
 
-.mm-eyebrow {
-    color: #E0A020;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 22px;
+.hero-content {
+position: relative;
+z-index: 2;
+}
+
+.mm-eyebrow,
+.mm-section-label {
+color: var(--red);
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 2px;
 }
 
 .mm-hero h1 {
-    font-size: clamp(35px, 6vw, 65px);
-    line-height: 1.1;
-    font-weight: 900;
-    color: #263746;
+max-width: 850px;
+font-size: clamp(42px, 7vw, 82px);
+line-height: 1.08;
+margin: 22px 0;
+letter-spacing: -2px;
 }
 
 .mm-hero h1 span {
-    display: block;
-    color: #55BFEF;
+display: block;
+color: var(--red);
 }
 
 .mm-divider {
-    width: 75px;
-    height: 4px;
-    background: #F9B233;
-    margin: 30px auto;
-    border-radius: 5px;
+width: 75px;
+height: 5px;
+background: var(--red);
+margin: 28px 0;
 }
 
 .mm-intro {
-    max-width: 700px;
-    margin: auto;
-    font-size: 17px;
-    color: #647482;
+max-width: 690px;
+color: #D1D1D1;
+font-size: 17px;
+line-height: 1.9;
 }
 
 .mm-motto {
-    margin-top: 30px;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    color: #E0A020;
+margin-top: 28px;
+font-size: 12px;
+font-weight: 800;
+letter-spacing: 2px;
+color: var(--white);
 }
 
+.hero-button {
+display: inline-flex;
+align-items: center;
+gap: 22px;
+margin-top: 35px;
+padding: 14px 20px;
+background: var(--red);
+color: white;
+font-size: 11px;
+font-weight: 800;
+letter-spacing: .5px;
+transition: .3s;
+}
 
-/* =====================================
-   PLATEFORMES
-===================================== */
+.hero-button span {
+font-size: 20px;
+}
+
+.hero-button:hover {
+background: var(--red-dark);
+transform: translateY(-3px);
+}
+
+.hero-decoration {
+position: absolute;
+border: 1px solid rgba(240,0,10,.18);
+border-radius: 50%;
+pointer-events: none;
+}
+
+.hero-circle-one {
+width: 450px;
+height: 450px;
+right: -130px;
+top: 20px;
+}
+
+.hero-circle-two {
+width: 300px;
+height: 300px;
+right: 90px;
+top: 170px;
+}
+
+.hero-bottom-line {
+position: absolute;
+bottom: 0;
+left: 0;
+width: 100%;
+height: 4px;
+background: linear-gradient(90deg, var(--red), transparent);
+}
+
+/* PLATFORMS */
 
 .mm-platforms {
-    background: #ffffff;
-    padding: 65px 20px;
-    text-align: center;
+background: #202020;
+padding: 75px 0;
+text-align: center;
 }
 
-.mm-platforms h2 {
-    font-size: 22px;
-    color: #263746;
-    margin-bottom: 12px;
-}
-
-.mm-platforms p {
-    color: #71808D;
-    font-size: 14px;
-    margin-bottom: 30px;
-}
-
-.platform-list {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.platform-list span {
-    padding: 12px 22px;
-    background: #F2F8FB;
-    border: 1px solid #E1EDF3;
-    border-radius: 30px;
-    color: #354957;
-    font-size: 14px;
-    font-weight: bold;
-}
-
-
-/* =====================================
-   RESPONSIVE HEADER
-===================================== */
-
-@media (max-width: 600px) {
-
-    .mm-header {
-        min-height: 70px;
-        padding: 12px 4%;
-    }
-
-    .mm-logo img {
-        width: 145px;
-    }
-
-    .back-button {
-        padding: 8px 10px;
-        font-size: 10px;
-    }
-
-    .mm-hero {
-        padding: 75px 18px;
-    }
-
-    .mm-intro {
-        font-size: 15px;
-    }
-
-}
-
-
-/* =====================================
-   SEUILS DE CERTIFICATION
-===================================== */
-
-.mm-thresholds {
-    padding: 85px 20px;
-    background: #F7FBFD;
-    text-align: center;
-}
-
-.mm-section-label {
-    color: #E0A020;
-    font-size: 11px;
-    font-weight: bold;
-    letter-spacing: 2px;
-    margin-bottom: 10px;
-}
-
+.mm-platforms h2,
 .mm-thresholds h2,
 .mm-method h2,
 .mm-certified h2 {
-    font-size: clamp(25px, 4vw, 34px);
-    color: #263746;
-    margin-bottom: 15px;
+font-size: clamp(25px, 4vw, 36px);
+line-height: 1.3;
+margin: 12px 0;
+letter-spacing: -.5px;
+}
+
+.platform-description {
+max-width: 620px;
+margin: 0 auto;
+color: var(--gray);
+font-size: 14px;
+}
+
+.platform-list {
+display: flex;
+justify-content: center;
+flex-wrap: wrap;
+gap: 12px;
+margin-top: 35px;
+}
+
+.platform-list span {
+min-width: 125px;
+padding: 13px 20px;
+border: 1px solid #414141;
+background: #292929;
+color: var(--white);
+font-size: 13px;
+font-weight: 700;
+transition: .3s;
+}
+
+.platform-list span:hover {
+border-color: var(--red);
+transform: translateY(-4px);
+}
+
+/* THRESHOLDS */
+
+.mm-thresholds {
+padding: 90px 0;
+background: var(--black);
+}
+
+.section-heading {
+text-align: center;
+margin-bottom: 45px;
 }
 
 .mm-section-intro {
-    max-width: 650px;
-    margin: 0 auto 40px;
-    color: #71808D;
-    font-size: 15px;
+max-width: 620px;
+margin: 12px auto 0;
+color: var(--gray);
+font-size: 14px;
 }
 
 .threshold-categories {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-    text-align: left;
+display: grid;
+grid-template-columns: repeat(2, 1fr);
+gap: 25px;
 }
 
 .threshold-card {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 12px;
-    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.04);
+background: var(--black-card);
+border: 1px solid #363636;
+padding: 30px;
+position: relative;
+overflow: hidden;
+transition: border-color .3s, transform .3s;
 }
 
-.threshold-card h3 {
-    font-size: 18px;
-    margin-bottom: 25px;
-    color: #263746;
-    text-align: center;
+.threshold-card:hover {
+border-color: rgba(240,0,10,.7);
+transform: translateY(-5px);
+}
+
+.card-top {
+display: flex;
+align-items: center;
+gap: 15px;
+padding-bottom: 22px;
+margin-bottom: 20px;
+border-bottom: 1px solid #414141;
+}
+
+.card-index {
+color: var(--red);
+font-size: 13px;
+font-weight: 800;
+}
+
+.card-top h3 {
+font-size: 19px;
+letter-spacing: 1px;
 }
 
 .threshold-item {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    padding: 17px 0;
-    border-bottom: 1px solid #EDF1F4;
+display: grid;
+grid-template-columns: 95px 1fr;
+align-items: center;
+gap: 5px 15px;
+padding: 17px 0;
+border-bottom: 1px solid #393939;
 }
 
 .threshold-item:last-child {
-    border-bottom: none;
+border-bottom: none;
 }
 
 .certification {
-    min-width: 90px;
-    text-align: center;
-    padding: 7px 10px;
-    border-radius: 5px;
-    font-size: 10px;
-    font-weight: bold;
-    color: #ffffff;
+grid-row: span 2;
+display: inline-flex;
+align-items: center;
+justify-content: center;
+min-height: 31px;
+padding: 5px 8px;
+font-size: 10px;
+font-weight: 900;
+letter-spacing: .5px;
 }
 
 .gold {
-    background: #D6A42D;
+background: #D9A928;
+color: #171717;
 }
 
 .platinum {
-    background: #8295A5;
+background: #C7CDD3;
+color: #171717;
 }
 
 .diamond {
-    background: #55BFEF;
+background: linear-gradient(135deg, #8BD9F5, #DCEEFF);
+color: #142333;
 }
 
 .threshold-item strong {
-    font-size: 17px;
-    color: #263746;
+font-size: 20px;
+line-height: 1.2;
 }
 
 .threshold-item small {
-    font-size: 10px;
-    color: #8997A2;
-    font-weight: bold;
+color: var(--gray);
+font-size: 9px;
+letter-spacing: 1.5px;
 }
 
 .mm-threshold-note {
-    margin-top: 30px;
-    color: #71808D;
-    font-size: 12px;
+margin-top: 25px;
+text-align: center;
+color: var(--gray);
+font-size: 12px;
 }
 
-
-/* =====================================
-   MODALITÉS
-===================================== */
+/* METHOD */
 
 .mm-method {
-    padding: 85px 20px;
-    background: #ffffff;
-    text-align: center;
+padding: 90px 0;
+background: #202020;
 }
 
 .method-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 22px;
-    margin-top: 45px;
-    text-align: left;
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 18px;
 }
 
 .method-card {
-    padding: 30px;
-    background: #F7FBFD;
-    border-radius: 10px;
-    border: 1px solid #EAF1F5;
+background: #292929;
+border: 1px solid #383838;
+padding: 30px 25px;
+min-height: 255px;
+transition: .3s;
+}
+
+.method-card:hover {
+border-color: var(--red);
+transform: translateY(-5px);
 }
 
 .method-number {
-    display: inline-block;
-    font-size: 28px;
-    font-weight: 900;
-    color: #F9B233;
-    margin-bottom: 20px;
+display: inline-block;
+color: var(--red);
+font-size: 30px;
+font-weight: 900;
+margin-bottom: 20px;
 }
 
 .method-card h3 {
-    color: #263746;
-    font-size: 17px;
-    margin-bottom: 12px;
+font-size: 17px;
+margin-bottom: 12px;
 }
 
 .method-card p {
-    color: #71808D;
-    font-size: 13px;
-    line-height: 1.8;
+color: var(--gray);
+font-size: 13px;
+line-height: 1.8;
 }
 
-
-/* =====================================
-   DEMANDE DE CERTIFICATION
-===================================== */
-
 .mm-request {
-    margin-top: 45px;
-    padding: 40px 25px;
-    background: #EAF7FD;
-    border-radius: 12px;
+margin-top: 45px;
+padding: 35px;
+background: #171717;
+border-left: 4px solid var(--red);
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 30px;
 }
 
 .mm-request h3 {
-    color: #263746;
-    font-size: 20px;
-    margin-bottom: 12px;
+font-size: 22px;
+margin: 8px 0;
 }
 
-.mm-request p {
-    color: #647482;
-    font-size: 14px;
-    margin-bottom: 25px;
+.mm-request p:not(.mm-section-label) {
+max-width: 650px;
+color: var(--gray);
+font-size: 13px;
 }
 
 .mm-email-button {
-    display: inline-block;
-    padding: 13px 25px;
-    background: #55BFEF;
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: bold;
-    border-radius: 5px;
-    transition: 0.3s;
+display: inline-flex;
+align-items: center;
+gap: 15px;
+padding: 14px 18px;
+background: var(--red);
+color: white;
+font-size: 11px;
+font-weight: 800;
+white-space: nowrap;
+transition: .3s;
 }
 
 .mm-email-button:hover {
-    background: #319BCB;
+background: var(--red-dark);
 }
 
-
-/* =====================================
-   RESPONSIVE SEUILS ET MODALITÉS
-===================================== */
-
-@media (max-width: 800px) {
-
-    .threshold-categories {
-        grid-template-columns: 1fr;
-    }
-
-    .method-grid {
-        grid-template-columns: 1fr;
-    }
-
+.mm-email-button span {
+font-size: 18px;
 }
 
-@media (max-width: 480px) {
-
-    .threshold-card {
-        padding: 22px 15px;
-    }
-
-    .threshold-item {
-        gap: 6px;
-    }
-
-    .certification {
-        min-width: 75px;
-        font-size: 9px;
-    }
-
-    .threshold-item strong {
-        font-size: 14px;
-    }
-
-    .threshold-item small {
-        font-size: 9px;
-    }
-
-}
-
-
-/* =====================================
-   ARTISTES CERTIFIÉS
-===================================== */
+/* ARTISTS */
 
 .mm-certified {
-    padding: 85px 20px;
-    background: #F7FBFD;
-    text-align: center;
+padding: 90px 0 100px;
+background: var(--black);
 }
 
 .artist-search {
-    max-width: 500px;
-    margin: 35px auto;
+max-width: 550px;
+margin: 35px auto;
+position: relative;
 }
 
 .artist-search input {
-    width: 100%;
-    padding: 15px 20px;
-    border: 1px solid #DCE8EF;
-    border-radius: 7px;
-    outline: none;
-    font-size: 14px;
-    background: #ffffff;
-    color: #263746;
+width: 100%;
+padding: 17px 20px 17px 50px;
+background: #252525;
+border: 1px solid #414141;
+outline: none;
+color: white;
+font-size: 14px;
+border-radius: 3px;
+transition: border-color .3s;
 }
 
 .artist-search input:focus {
-    border-color: #55BFEF;
-    box-shadow: 0 0 0 3px rgba(85, 191, 239, 0.12);
+border-color: var(--red);
+}
+
+.artist-search input::placeholder {
+color: #888;
+}
+
+.search-icon {
+position: absolute;
+left: 18px;
+top: 50%;
+transform: translateY(-50%);
+color: var(--red);
+font-size: 27px;
 }
 
 .artists-list {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 20px;
-    text-align: left;
+min-height: 100px;
 }
 
 .empty-state {
-    grid-column: 1 / -1;
-    padding: 45px 20px;
-    background: #ffffff;
-    border: 1px dashed #C9DCE7;
-    border-radius: 10px;
-    color: #81919D;
-    font-size: 14px;
-    text-align: center;
+text-align: center;
+color: var(--gray);
+padding: 30px 15px;
+border: 1px dashed #414141;
+font-size: 13px;
 }
 
-
-/* =====================================
-   PIED DE PAGE
-===================================== */
+/* FOOTER */
 
 .mm-footer {
-    background: #263746;
-    color: #ffffff;
-    padding: 55px 20px 20px;
-    text-align: center;
+background: #101010;
+border-top: 1px solid #303030;
+padding: 55px 6% 20px;
+text-align: center;
 }
 
 .mm-footer-content {
-    max-width: 600px;
-    margin: auto;
+max-width: 600px;
+margin: auto;
 }
 
 .mm-footer-logo {
-    width: 170px;
-    max-width: 70%;
-    height: auto;
-    margin-bottom: 20px;
+width: 180px;
+height: auto;
+display: block;
+margin: 0 auto 22px;
 }
 
 .mm-footer-content h3 {
-    font-size: 17px;
-    margin-bottom: 10px;
-    letter-spacing: 1px;
+font-size: 16px;
+letter-spacing: 1px;
 }
 
-.mm-footer-content p {
-    color: #D0DCE4;
-    font-size: 13px;
+.mm-footer-content > p:not(.mm-footer-motto) {
+color: var(--gray);
+font-size: 13px;
+margin-top: 10px;
 }
 
 .mm-footer-motto {
-    margin-top: 20px;
-    color: #F9B233 !important;
-    font-size: 11px !important;
-    font-weight: bold;
-    letter-spacing: 2px;
+color: var(--red);
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 2px;
+margin-top: 20px;
 }
 
 .mm-footer-bottom {
-    margin-top: 45px;
-    padding-top: 20px;
-    border-top: 1px solid rgba(255,255,255,0.12);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
-}
-
-.mm-footer-bottom p {
-    color: #B8C6D0;
-    font-size: 11px;
+margin-top: 45px;
+padding-top: 20px;
+border-top: 1px solid #303030;
+display: flex;
+justify-content: space-between;
+gap: 15px;
+color: #858585;
+font-size: 11px;
 }
 
 .mm-footer-bottom a {
-    color: #55BFEF;
-    font-size: 12px;
-    text-decoration: none;
+color: white;
+transition: color .3s;
 }
 
 .mm-footer-bottom a:hover {
-    color: #F9B233;
+color: var(--red);
 }
 
+/* ANIMATIONS */
 
-/* =====================================
-   RESPONSIVE ARTISTES ET FOOTER
-===================================== */
-
-@media (max-width: 650px) {
-
-    .artists-list {
-        grid-template-columns: 1fr;
-    }
-
-    .mm-footer-bottom {
-        flex-direction: column;
-        text-align: center;
-    }
-
+.reveal {
+opacity: 0;
+transform: translateY(28px);
+transition: opacity .75s ease, transform .75s ease;
 }
 
-
-/* =====================================
-   FICHES DES ARTISTES
-===================================== */
-
-.artist-card {
-    background: #ffffff;
-    padding: 30px;
-    border-radius: 10px;
-    border: 1px solid #E5EDF2;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
-    transition: 0.3s;
+.reveal.visible {
+opacity: 1;
+transform: translateY(0);
 }
 
-.artist-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.07);
-}
+/* RESPONSIVE */
 
-.artist-card h3 {
-    color: #263746;
-    font-size: 20px;
-    margin-bottom: 8px;
-}
+@media (max-width: 1050px) {
 
-.artist-card p {
-    color: #82919C;
-    font-size: 13px;
-    margin-bottom: 20px;
-}
-
-.artist-card button {
-    background: #55BFEF;
-    color: #ffffff;
-    border: none;
-    padding: 12px 18px;
-    border-radius: 5px;
-    font-size: 11px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: 0.3s;
-}
-
-.artist-card button:hover {
-    background: #319BCB;
-}
-
-
-/* =====================================
-   DÉTAILS D'UN ARTISTE
-===================================== */
-
-.artist-back-button {
-    grid-column: 1 / -1;
-    justify-self: start;
-    background: transparent;
-    border: 1px solid #55BFEF;
-    color: #319BCB;
-    padding: 10px 16px;
-    border-radius: 5px;
-    font-size: 12px;
-    font-weight: bold;
-    cursor: pointer;
-}
-
-.artist-details-title {
-    grid-column: 1 / -1;
-    color: #263746;
-    font-size: 25px;
-    margin: 15px 0;
-}
-
-
-/* =====================================
-   ŒUVRES CERTIFIÉES
-===================================== */
-
-.work-card {
-    grid-column: 1 / -1;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
+.mm-header {
+    padding: 12px 4%;
     gap: 15px;
-    background: #ffffff;
-    padding: 22px;
-    border-radius: 8px;
-    border: 1px solid #E5EDF2;
 }
 
-.work-type {
-    color: #E0A020;
-    font-size: 10px;
-    font-weight: bold;
-    text-transform: uppercase;
+.mm-navigation {
+    gap: 13px;
 }
 
-.work-card h4 {
-    color: #263746;
-    font-size: 16px;
-    margin-top: 5px;
-}
-
-.work-certification {
-    background: #D6A42D;
-    color: #ffffff;
-    padding: 9px 15px;
-    border-radius: 5px;
+.mm-navigation a {
     font-size: 11px;
-    font-weight: bold;
-    white-space: nowrap;
 }
 
+.mm-logo img {
+    width: 120px;
+}
 
-/* =====================================
-   RESPONSIVE
-===================================== */
-
-@media (max-width: 480px) {
-
-    .artist-card {
-        padding: 22px;
-    }
-
-    .work-card {
-        padding: 16px;
-    }
-
-    .work-card h4 {
-        font-size: 14px;
-    }
-
-    .work-certification {
-        padding: 8px 10px;
-        font-size: 10px;
-    }
+.back-button {
+    font-size: 9px;
+    padding: 10px;
+}
 
 }
 
+@media (max-width: 850px) {
 
+.mm-header {
+    min-height: 75px;
+}
 
-.artist-link {
+.menu-toggle {
     display: block;
-    padding: 18px 20px;
-    margin-bottom: 12px;
-    background: #ffffff;
-    border: 1px solid #55BFEF;
-    border-radius: 10px;
-    color: #222222;
-    font-size: 18px;
-    font-weight: 600;
-    text-decoration: none;
-    transition: 0.3s ease;
+    order: 3;
 }
 
-.artist-link:hover {
-    background: #55BFEF;
-    color: #ffffff;
+.back-button {
+    margin-left: auto;
+    margin-right: 8px;
+}
+
+.mm-navigation {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: #111;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 7%;
+    transition: max-height .35s ease, padding .35s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.mm-navigation.active {
+    max-height: 400px;
+    padding: 15px 7% 20px;
+    border-bottom-color: #333;
+}
+
+.mm-navigation a {
+    width: 100%;
+    padding: 11px 0;
+    border-bottom: 1px solid #292929;
+    font-size: 13px;
+}
+
+.method-grid {
+    grid-template-columns: 1fr;
+}
+
+.method-card {
+    min-height: auto;
+}
+
+.mm-request {
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+}
+
+@media (max-width: 600px) {
+
+.mm-container {
+    width: 90%;
+}
+
+.mm-logo img {
+    width: 105px;
+}
+
+.back-button {
+    font-size: 8px;
+    padding: 9px 10px;
+}
+
+.mm-hero {
+    min-height: 500px;
+    padding: 75px 0;
+}
+
+.mm-hero h1 {
+    font-size: 43px;
+    letter-spacing: -1.5px;
+}
+
+.mm-intro {
+    font-size: 15px;
+}
+
+.mm-motto {
+    font-size: 10px;
+    line-height: 1.8;
+}
+
+.hero-circle-one {
+    right: -280px;
+}
+
+.hero-circle-two {
+    right: -100px;
+}
+
+.mm-platforms,
+.mm-thresholds,
+.mm-method,
+.mm-certified {
+    padding: 65px 0;
+}
+
+.platform-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.platform-list span {
+    min-width: 0;
+    padding: 13px 8px;
+    font-size: 12px;
+}
+
+.platform-list span:last-child {
+    grid-column: 1 / -1;
+}
+
+.threshold-categories {
+    grid-template-columns: 1fr;
+}
+
+.threshold-card {
+    padding: 22px 18px;
+}
+
+.threshold-item {
+    grid-template-columns: 85px 1fr;
+    gap: 5px 10px;
+}
+
+.threshold-item strong {
+    font-size: 18px;
+}
+
+.mm-request {
+    padding: 25px 20px;
+}
+
+.mm-request h3 {
+    font-size: 19px;
+}
+
+.mm-email-button {
+    white-space: normal;
+}
+
+.mm-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+*,
+*::before,
+*::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+}
+
+.reveal {
+    opacity: 1;
+    transform: none;
+}
+
+}
+
+
+/* ACCÈS AUX CERTIFICATIONS */
+
+.certification-access {
+max-width: 650px;
+margin: auto;
+padding: 45px 25px;
+text-align: center;
+background: var(--black-card);
+border: 1px solid #393939;
+border-top: 3px solid var(--red);
+}
+
+.access-year {
+display: inline-block;
+color: var(--red);
+font-size: 42px;
+font-weight: 900;
+margin-bottom: 10px;
+}
+
+.certification-access h3 {
+font-size: 19px;
+margin-bottom: 8px;
+}
+
+.certification-access p {
+color: var(--gray);
+font-size: 13px;
+margin-bottom: 25px;
+}
+
+.certification-button {
+display: inline-flex;
+align-items: center;
+gap: 25px;
+padding: 15px 23px;
+background: var(--red);
+border: none;
+color: white;
+font-size: 12px;
+font-weight: 800;
+cursor: pointer;
+transition: .3s;
+}
+
+.certification-button:hover {
+background: var(--red-dark);
+transform: translateY(-3px);
+}
+
+.certification-button span {
+font-size: 20px;
+}
+
+/* PANNEAU DES CERTIFICATIONS */
+
+.certifications-panel {
+display: none;
+margin-top: 35px;
+padding: 30px;
+background: #202020;
+border: 1px solid #393939;
+}
+
+.certifications-panel.active {
+display: block;
+animation: panelAppear .4s ease;
+}
+
+.panel-heading {
+display: flex;
+justify-content: space-between;
+align-items: center;
+gap: 15px;
+padding-bottom: 20px;
+border-bottom: 1px solid #393939;
+}
+
+.panel-heading h3 {
+font-size: 22px;
+margin-top: 5px;
+}
+
+.close-button {
+background: transparent;
+border: 1px solid #555;
+color: white;
+padding: 9px 13px;
+font-size: 10px;
+font-weight: 700;
+cursor: pointer;
+transition: .3s;
+}
+
+.close-button:hover {
+background: var(--red);
+border-color: var(--red);
+}
+
+.certifications-panel .artist-search {
+margin: 25px auto;
+}
+
+@keyframes panelAppear {
+from {
+opacity: 0;
+transform: translateY(15px);
+}
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@media (max-width: 550px) {
+.certification-access {
+padding: 35px 18px;
+}
+
+.certifications-panel {
+    padding: 20px 15px;
+}
+
+.panel-heading h3 {
+    font-size: 17px;
+}
+
 }

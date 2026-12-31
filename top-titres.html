@@ -1,997 +1,205 @@
-<!DOCTYPE html>
-<html lang="fr">
-
+<!DOCTYPE html><html lang="fr">
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez le classement Top Titres de l'Institut Musical Congolais.">
+    <title>Top Titres | Institut Musical Congolais</title><link rel="stylesheet" href="top.css">
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <title>
-        Titres : Top 100 RDC — Institut Musical Congolais
-    </title>
+</head><body><header class="header">
 
-    <meta
-        name="description"
-        content="Titres : Top 100 RDC — classement des titres musicaux en République démocratique du Congo."
-    >
+    <a href="index.html" class="logo">
+        <img src="images/logo-imc.png" alt="Logo IMC">
+    </a>
 
-    <link
-        rel="icon"
-        type="image/png"
-        href="logo-imc.png"
-    >
+    <nav class="navigation" id="navigation">
+        <a href="index.html">Accueil</a>
+        <a href="top-albums.html">Top Albums</a>
+        <a href="top-titres.html" class="active">Top Titres</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="a-propos.html">À propos</a>
+    </nav>
 
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
-
-    <link
-        rel="stylesheet"
-        href="top-imc.css"
-    >
-
-</head>
-
-
-<body>
-
-
-    <!-- =========================
-         EN-TÊTE
-    ========================== -->
-
-    <header class="site-header">
-
-        <div class="header-inner">
-
-            <a
-                href="index.html"
-                class="logo"
-            >
-
-                <img
-                    src="logo-imc.png"
-                    alt="Institut Musical Congolais - IMC"
-                >
-
-            </a>
-
-
-            <button
-                class="menu-btn"
-                id="menuButton"
-                type="button"
-                aria-label="Ouvrir le menu"
-                aria-expanded="false"
-            >
-
-                ☰
-
-            </button>
-
-        </div>
-
-
-        <!-- =========================
-             MENU PRINCIPAL
-        ========================== -->
-
-        <nav
-            class="main-menu"
-            id="mainMenu"
-        >
-
-
-            <!-- ACCUEIL -->
-
-            <a
-                href="index.html"
-                class="menu-link"
-            >
-
-                Accueil
-
-            </a>
-            
-            
-            <a
-                href="actualites.html"
-                class="menu-link"
-            >
-                Actualités IMC
-            </a>
-
-
-
-            <!-- =========================
-                 LES TOPS IMC
-            ========================== -->
-
-            <button
-                class="menu-dropdown-button"
-                id="topsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les Tops IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="topsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-
-            <div
-                class="submenu"
-                id="topsSubmenu"
-            >
-
-                <a href="top-albums.html">
-                    Top Albums
-                </a>
-
-                <a href="top-titres.html">
-                    Top Titres
-                </a>
-
-                <a href="a-propos-tops.html">
-                    À propos des Tops IMC
-                </a>
-
-            </div>
-
-
-
-            <!-- =========================
-                 LES CERTIFICATIONS IMC
-            ========================== -->
-
-            <button
-                class="menu-dropdown-button"
-                id="certificationsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les certifications IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="certificationsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-
-            <div
-                class="submenu"
-                id="certificationsSubmenu"
-            >
-
-                <a href="certification.html">
-                    Certification IMC
-                </a>
-
-                <a href="certification-export-africa.html">
-                    Certification IMC Export Africa
-                </a>
-
-                <a href="certification-export-world.html">
-                    Certification IMC Export World
-                </a>
-
-            </div>
-
-
-
-            <!-- À PROPOS -->
-
-            <a
-                href="a-propos.html"
-                class="menu-link"
-            >
-
-                À propos de l'IMC
-
-            </a>
-
-
-        </nav>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
 </header>
 
+<main>
 
-<main class="top-albums-page">
+    <section class="ranking-hero">
+        <div class="ranking-hero-content">
+            <span class="hero-label">IMC CHARTS</span>
+            <h1>TOP <span>TITRES</span></h1>
+            <p>Les titres qui marquent la musique congolaise.</p>
+            <div class="hero-signature">MESURER. CERTIFIER. VALORISER.</div>
+        </div>
 
-    <section class="top-albums-header">
-
-        <h1>
-            TITRES : TOP 100 RDC
-        </h1>
-
-        <p class="top-albums-period">
-            Classement du 18 au 24 septembre 2026
-        </p>
-
+        <div class="hero-decoration">
+            <div class="hero-circle circle-one"></div>
+            <div class="hero-circle circle-two"></div>
+            <div class="hero-imc">IMC</div>
+        </div>
     </section>
 
+    <section class="ranking-section">
 
-    <section class="top-albums-ranking">
+        <div class="ranking-heading">
+            <span class="section-label">LE CLASSEMENT OFFICIEL</span>
+            <h2>Top 50 Titres</h2>
+            <p>Découvrez les 50 titres les plus performants du classement.</p>
+        </div>
 
-        <div class="top-albums-table-wrapper">
-          
-          <table class="top-albums-table">
-    <thead>
-        <tr>
-            <th>PLACE</th>
-            <th>ÉVOLUTION</th>
-            <th>POCHETTE</th>
-            <th>NOM DU TITRE</th>
-            <th>ARTISTE</th>
-        </tr>
-    </thead>
+        <div class="ranking-period">
+            <span class="period-dot"></span>
+            CLASSEMENT DU 18 AU 24 SEPTEMBRE 2026
+        </div>
 
-    <tbody>
-        <tr>
-            <td>1</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DÉLIRIUM" class="album-cover"></td>
-            <td>DÉLIRIUM</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>2</td>
-            <td>=</td>
-            <td><img src="images/xx délirium.jpg" alt="KITAMATA" class="album-cover"></td>
-            <td>KITAMATA</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>3</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="MISS LOLO" class="album-cover"></td>
-            <td>MISS LOLO</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>4</td>
-            <td>+3</td>
-            <td><img src="images/melo décalé.jpg" alt="MÉLO DÉCALÉ" class="album-cover"></td>
-            <td>MÉLO DÉCALÉ</td>
-            <td>Tiakola</td>
-        </tr>
-        <tr>
-            <td>5</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="FIGURE DE STYLE" class="album-cover"></td>
-            <td>FIGURE DE STYLE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>6</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="ORGASY" class="album-cover"></td>
-            <td>ORGASY</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>7</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="CRIME PASSIONNEL" class="album-cover"></td>
-            <td>CRIME PASSIONNEL</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>8</td>
-            <td>nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="COMPLICES" class="album-cover"></td>
-            <td>COMPLICES</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>9</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="EUPHORIE" class="album-cover"></td>
-            <td>EUPHORIE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>10</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DOUDOU" class="album-cover"></td>
-            <td>DOUDOU</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>11</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="PROSTERNEZ-VOUS" class="album-cover"></td>
-            <td>PROSTERNEZ-VOUS</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>12</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="RAISON DE VIVRE" class="album-cover"></td>
-            <td>RAISON DE VIVRE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>13</td>
-            <td>-12</td>
-            <td><img src="images/xx.jpg" alt="LOST" class="album-cover"></td>
-            <td>LOST</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>14</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="PALABRE" class="album-cover"></td>
-            <td>PALABRE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>15</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="JE N'AIME QUE TOI" class="album-cover"></td>
-            <td>JE N'AIME QUE TOI</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>16</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="SANS ILLUSION" class="album-cover"></td>
-            <td>SANS ILLUSION</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>17</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="AMOUR CRUEL" class="album-cover"></td>
-            <td>AMOUR CRUEL</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>18</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DEN'S LOVE" class="album-cover"></td>
-            <td>DEN'S LOVE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>19</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="RÉSURRECTION" class="album-cover"></td>
-            <td>RÉSURRECTION</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>20</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="SECRET DE BAKALOS" class="album-cover"></td>
-            <td>SECRET DE BAKALOS</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>21</td>
-            <td>Nouveau</td>
-            <td><img src="images/psaumes 2026.jpg" alt="PERMANENT" class="album-cover"></td>
-            <td>PERMANENT</td>
-            <td>David Ize & Moïse Ngofo</td>
-        </tr>
-        <tr>
-            <td>22</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="CHÉR DE CHÉ" class="album-cover"></td>
-            <td>CHÉR DE CHÉ</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>23</td>
-            <td>-15</td>
-            <td><img src="images/pineapple.jpg" alt="PINEAPPLE" class="album-cover"></td>
-            <td>PINEAPPLE</td>
-            <td>Leto</td>
-        </tr>
-        <tr>
-            <td>24</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="SIDBOY" class="album-cover"></td>
-            <td>SIDBOY</td>
-            <td>Fally Ipupa, Stanley Enow & Gaz Mawete</td>
-        </tr>
-        <tr>
-            <td>25</td>
-            <td>+5</td>
-            <td><img src="images/xx délirium.jpg" alt="WANNA DANCE" class="album-cover"></td>
-            <td>WANNA DANCE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-    </tbody>
-</table>
+        <div class="ranking-legend">
+            <span><b class="legend-up">▲</b> Montée</span>
+            <span><b class="legend-down">▼</b> Descente</span>
+            <span><b class="legend-same">—</b> Stable</span>
+            <span><b class="legend-new">NEW</b> Nouvelle entrée</span>
+        </div>
 
-<table class="top-albums-table">
-    <tbody>
-        <tr>
-            <td>26</td>
-            <td>-20</td>
-            <td><img src="images/deux êtres.jpg" alt="DEUX ÊTRES" class="album-cover"></td>
-            <td>DEUX ÊTRES</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>27</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="MINUIT" class="album-cover"></td>
-            <td>MINUIT</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>28</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="FIDÉLITÉ" class="album-cover"></td>
-            <td>FIDÉLITÉ</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>29</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="AMI, CHÉRI" class="album-cover"></td>
-            <td>AMI, CHÉRI</td>
-            <td>Fally Ipupa & Dj Kawest</td>
-        </tr>
-        <tr>
-            <td>30</td>
-            <td>+12</td>
-            <td><img src="images/xx délirium.jpg" alt="BONHEUR PARFAIT" class="album-cover"></td>
-            <td>BONHEUR PARFAIT</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>31</td>
-            <td>-15</td>
-            <td><img src="images/vive la monnaie.jpg" alt="VIVE LA MONNAIE" class="album-cover"></td>
-            <td>VIVE LA MONNAIE</td>
-            <td>Gims & Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>32</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="CHOIX ÉTERNEL" class="album-cover"></td>
-            <td>CHOIX ÉTERNEL</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>33</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="UN JOUR" class="album-cover"></td>
-            <td>UN JOUR</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>34</td>
-            <td>-30</td>
-            <td><img src="images/nde na tingamo.jpg" alt="NDE NA TINGAMO" class="album-cover"></td>
-            <td>NDE NA TINGAMO</td>
-            <td>Transco Léopard</td>
-        </tr>
-        <tr>
-            <td>35</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="CADENCE" class="album-cover"></td>
-            <td>CADENCE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>36</td>
-            <td>-27</td>
-            <td><img src="images/sexy nana.jpg" alt="SEXY NANA" class="album-cover"></td>
-            <td>SEXY NANA</td>
-            <td>Aya Nakamura & La Rvfleuse</td>
-        </tr>
-        <tr>
-            <td>37</td>
-            <td>-34</td>
-            <td><img src="images/arena way.jpg" alt="ZANDO" class="album-cover"></td>
-            <td>ZANDO</td>
-            <td>Innoss'B & Zakalara</td>
-        </tr>
-        <tr>
-            <td>38</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="MO PERSO" class="album-cover"></td>
-            <td>MO PERSO</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>39</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DOC JEFF 3" class="album-cover"></td>
-            <td>DOC JEFF 3</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>40</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="BINÔME" class="album-cover"></td>
-            <td>BINÔME</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>41</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="HONORABLE UNIQUE" class="album-cover"></td>
-            <td>HONORABLE UNIQUE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>42</td>
-            <td>Ré-entrée</td>
-            <td><img src="images/wagyu.jpg" alt="WAGYU" class="album-cover"></td>
-            <td>WAGYU</td>
-            <td>Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>43</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="VICTOIRE" class="album-cover"></td>
-            <td>VICTOIRE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>44</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DYNASTIE KO" class="album-cover"></td>
-            <td>DYNASTIE KO</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>45</td>
-            <td>Nouveau</td>
-            <td><img src="images/energy.jpg" alt="UBER" class="album-cover"></td>
-            <td>UBER</td>
-            <td>Franglish, Keblack & Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>46</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="DONALD" class="album-cover"></td>
-            <td>DONALD</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>47</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="HOMMAGE" class="album-cover"></td>
-            <td>HOMMAGE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>48</td>
-            <td>-36</td>
-            <td><img src="images/sans limite.jpg" alt="SANS LIMITE" class="album-cover"></td>
-            <td>SANS LIMITE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>49</td>
-            <td>-39</td>
-            <td><img src="images/spirits.jpg" alt="SPIRITS" class="album-cover"></td>
-            <td>SPIRITS</td>
-            <td>Pson</td>
-        </tr>
-        <tr>
-            <td>50</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="SOLITAIRE" class="album-cover"></td>
-            <td>SOLITAIRE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-    </tbody>
-</table>
+        <div class="table-container">
+            <table class="ranking-table">
 
-<table class="top-albums-table">
-    <tbody>
-        <tr>
-            <td>51</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="C'EST COMMENT" class="album-cover"></td>
-            <td>C'EST COMMENT</td>
-            <td>Fally Ipupa & Afrika'n Legend</td>
-        </tr>
-        <tr>
-            <td>52</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="REYNA" class="album-cover"></td>
-            <td>REYNA</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>53</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="PARTENAIRE" class="album-cover"></td>
-            <td>PARTENAIRE</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>54</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="EMMÈNE-MOI" class="album-cover"></td>
-            <td>EMMÈNE-MOI</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>55</td>
-            <td>-28</td>
-            <td><img src="images/24.5 mhz.jpg" alt="TÉLESCOPE" class="album-cover"></td>
-            <td>TÉLESCOPE</td>
-            <td>Zepekenio</td>
-        </tr>
-        <tr>
-            <td>56</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="JUL, KAT (KATENGOURA)" class="album-cover"></td>
-            <td>JUL, KAT (KATENGOURA)</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>57</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="RDV" class="album-cover"></td>
-            <td>RDV</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>58</td>
-            <td>-39</td>
-            <td><img src="images/starrgirl.jpg" alt="HEAVEN BABY" class="album-cover"></td>
-            <td>HEAVEN BABY</td>
-            <td>Ayra Starr & Zayn</td>
-        </tr>
-        <tr>
-            <td>59</td>
-            <td>-38</td>
-            <td><img src="images/l'undertaker, pt 2.jpg" alt="DINGARI" class="album-cover"></td>
-            <td>DINGARI</td>
-            <td>Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>60</td>
-            <td>-37</td>
-            <td><img src="images/maladie.jpg" alt="MALADIE" class="album-cover"></td>
-            <td>MALADIE</td>
-            <td>Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>61</td>
-            <td>-48</td>
-            <td><img src="images/xx.jpg" alt="JAM" class="album-cover"></td>
-            <td>JAM</td>
-            <td>Fally Ipupa & Wizkid</td>
-        </tr>
-        <tr>
-            <td>62</td>
-            <td>-45</td>
-            <td><img src="images/xx.jpg" alt="DOUCEMENT" class="album-cover"></td>
-            <td>DOUCEMENT</td>
-            <td>Fally Ipupa & Joé Dwèt Filé</td>
-        </tr>
-        <tr>
-            <td>63</td>
-            <td>-19</td>
-            <td><img src="images/histoire remix.jpg" alt="HISTOIRE remix" class="album-cover"></td>
-            <td>HISTOIRE remix</td>
-            <td>Bantu B & V.A</td>
-        </tr>
-        <tr>
-            <td>64</td>
-            <td>-59</td>
-            <td><img src="images/xx.jpg" alt="PÉPÉLÉ" class="album-cover"></td>
-            <td>PÉPÉLÉ</td>
-            <td>Fally Ipupa & Guy2BezBar</td>
-        </tr>
-        <tr>
-            <td>65</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="ADVIENNE QUE POURRA" class="album-cover"></td>
-            <td>ADVIENNE QUE POURRA</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>66</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="FAYA BENZ" class="album-cover"></td>
-            <td>FAYA BENZ</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>67</td>
-            <td>-52</td>
-            <td><img src="images/i love you.jpg" alt="I LOVE YOU" class="album-cover"></td>
-            <td>I LOVE YOU</td>
-            <td>Gally</td>
-        </tr>
-        <tr>
-            <td>68</td>
-            <td>-16</td>
-            <td><img src="images/lumière.jpg" alt="MAMAN" class="album-cover"></td>
-            <td>MAMAN</td>
-            <td>Zakalara</td>
-        </tr>
-        <tr>
-            <td>69</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="ALIKEY" class="album-cover"></td>
-            <td>ALIKEY</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>70</td>
-            <td>-14</td>
-            <td><img src="images/message.jpg" alt="MESSAGE" class="album-cover"></td>
-            <td>MESSAGE</td>
-            <td>Bantu B</td>
-        </tr>
-        <tr>
-            <td>71</td>
-            <td>-20</td>
-            <td><img src="images/holygod.jpg" alt="HOLYGOD" class="album-cover"></td>
-            <td>HOLYGOD</td>
-            <td>Bantu B</td>
-        </tr>
-        <tr>
-            <td>72</td>
-            <td>Nouveau</td>
-            <td><img src="images/karaba.jpg" alt="KARABA" class="album-cover"></td>
-            <td>KARABA</td>
-            <td>Dj Renaldo, Rebo & Bargoss</td>
-        </tr>
-        <tr>
-            <td>73</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="FOURAH" class="album-cover"></td>
-            <td>FOURAH</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>74</td>
-            <td>-16</td>
-            <td><img src="images/lumière.jpg" alt="PRIX DE LA VIE" class="album-cover"></td>
-            <td>PRIX DE LA VIE</td>
-            <td>Zakalara</td>
-        </tr>
-        <tr>
-            <td>75</td>
-            <td>-64</td>
-            <td><img src="images/bilolo.jpg" alt="BILOLO" class="album-cover"></td>
-            <td>BILOLO</td>
-            <td>Transco Léopard</td>
-        </tr>
-    </tbody>
-</table>
+                <thead>
+                    <tr>
+                        <th>PLACE</th>
+                        <th>ÉVOLUTION</th>
+                        <th>POCHETTE</th>
+                        <th>NOM DU TITRE</th>
+                        <th>ARTISTE</th>
+                    </tr>
+                </thead>
 
-<table class="top-albums-table">
-    <tbody>
-        <tr>
-            <td>76</td>
-            <td>-10</td>
-            <td><img src="images/number one.jpg" alt="ESILI" class="album-cover"></td>
-            <td>ESILI</td>
-            <td>Moïse Mbiye</td>
-        </tr>
-        <tr>
-            <td>77</td>
-            <td>-15</td>
-            <td><img src="images/prototype (indusa).jpg" alt="Kondoko" class="album-cover"></td>
-            <td>Kondoko</td>
-            <td>Gaz Mawete, Chily, Werrason & Suintement</td>
-        </tr>
-        <tr>
-            <td>78</td>
-            <td>Nouveau</td>
-            <td><img src="images/champagnemayo.jpg" alt="CHAMPAGNE" class="album-cover"></td>
-            <td>CHAMPAGNE</td>
-            <td>Mayo, Guy2BezBar & Genezio</td>
-        </tr>
-        <tr>
-            <td>79</td>
-            <td>-50</td>
-            <td><img src="images/404.jpg" alt="NAO ENTENDE" class="album-cover"></td>
-            <td>NAO ENTENDE</td>
-            <td>Triangle des Bermudes & Francis Mercier</td>
-        </tr>
-        <tr>
-            <td>80</td>
-            <td>-11</td>
-            <td><img src="images/arena way.jpg" alt="SOKOLA" class="album-cover"></td>
-            <td>SOKOLA</td>
-            <td>Innoss'B</td>
-        </tr>
-        <tr>
-            <td>81</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="MIGUEL TSHIS" class="album-cover"></td>
-            <td>MIGUEL TSHIS</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>82</td>
-            <td>-47</td>
-            <td><img src="images/ipseite.jpg" alt="E. SIGNALER" class="album-cover"></td>
-            <td>E. SIGNALER</td>
-            <td>Damso</td>
-        </tr>
-        <tr>
-            <td>83</td>
-            <td>-30</td>
-            <td><img src="images/oyo biso binza.jpg" alt="OYO BISO BINZA" class="album-cover"></td>
-            <td>OYO BISO BINZA</td>
-            <td>Transco Léopard</td>
-        </tr>
-        <tr>
-            <td>84</td>
-            <td>-58</td>
-            <td><img src="images/404.jpg" alt="À L'AISE" class="album-cover"></td>
-            <td>À L'AISE</td>
-            <td>Triangle des Bermudes & L2B</td>
-        </tr>
-        <tr>
-            <td>85</td>
-            <td>-9</td>
-            <td><img src="images/bayo.jpg" alt="BAYO" class="album-cover"></td>
-            <td>BAYO</td>
-            <td>Pson</td>
-        </tr>
-        <tr>
-            <td>86</td>
-            <td>-50</td>
-            <td><img src="images/jefe.jpg" alt="VVS" class="album-cover"></td>
-            <td>VVS</td>
-            <td>Ninho</td>
-        </tr>
-        <tr>
-            <td>87</td>
-            <td>Nouveau</td>
-            <td><img src="images/fille à papa.jpg" alt="FILLE À PAPA" class="album-cover"></td>
-            <td>FILLE À PAPA</td>
-            <td>Vacra & La Rvfleuse</td>
-        </tr>
-        <tr>
-            <td>88</td>
-            <td>-10</td>
-            <td><img src="images/lumière.jpg" alt="L'ARGENT" class="album-cover"></td>
-            <td>L'ARGENT</td>
-            <td>Zakalara & Babydaiz</td>
-        </tr>
-        <tr>
-            <td>89</td>
-            <td>Nouveau</td>
-            <td><img src="images/xx délirium.jpg" alt="JS" class="album-cover"></td>
-            <td>JS</td>
-            <td>Fally Ipupa</td>
-        </tr>
-        <tr>
-            <td>90</td>
-            <td>-57</td>
-            <td><img src="images/m.i.l.s 3.jpg" alt="TOUT EN GUCCI" class="album-cover"></td>
-            <td>TOUT EN GUCCI</td>
-            <td>Ninho</td>
-        </tr>
-        <tr>
-            <td>91</td>
-            <td>-10</td>
-            <td><img src="images/ndoto ya baba remix.jpg" alt="NDOTO YA BABA remix" class="album-cover"></td>
-            <td>NDOTO YA BABA remix</td>
-            <td>Muzmay, Bantu B & V.A</td>
-        </tr>
-        <tr>
-            <td>92</td>
-            <td>-47</td>
-            <td><img src="images/ba sango malamu.jpg" alt="BA SANGO MALAMU" class="album-cover"></td>
-            <td>BA SANGO MALAMU</td>
-            <td>Moïse Mbiye</td>
-        </tr>
-        <tr>
-            <td>93</td>
-            <td>Ré-entrée</td>
-            <td><img src="images/love ya rs.jpg" alt="LOVE YA RS" class="album-cover"></td>
-            <td>LOVE YA RS</td>
-            <td>Innoss'B</td>
-        </tr>
-        <tr>
-            <td>94</td>
-            <td>Nouveau</td>
-            <td><img src="images/l'undertaker, pt 2.jpg" alt="4" class="album-cover"></td>
-            <td>4</td>
-            <td>Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>95</td>
-            <td>-21</td>
-            <td><img src="images/au clair de la lune.jpg" alt="AU CLAIR DE LA LUNE" class="album-cover"></td>
-            <td>AU CLAIR DE LA LUNE</td>
-            <td>Jaguaman & The Mingongo</td>
-        </tr>
-        <tr>
-            <td>96</td>
-            <td>-55</td>
-            <td><img src="images/jefe.jpg" alt="JEFE" class="album-cover"></td>
-            <td>JEFE</td>
-            <td>Ninho</td>
-        </tr>
-        <tr>
-            <td>97</td>
-            <td>-63</td>
-            <td><img src="images/badman gangsta.jpg" alt="BADMAN GANGSTA" class="album-cover"></td>
-            <td>BADMAN GANGSTA</td>
-            <td>Asake & Tiakola</td>
-        </tr>
-        <tr>
-            <td>98</td>
-            <td>-67</td>
-            <td><img src="images/jeune&innocent.jpg" alt="SO MAWA" class="album-cover"></td>
-            <td>SO MAWA</td>
-            <td>R2 & Mauvais Djo</td>
-        </tr>
-        <tr>
-            <td>99</td>
-            <td>Nouveau</td>
-            <td><img src="images/lindanda (live).jpg" alt="LINDANDA (live)" class="album-cover"></td>
-            <td>LINDANDA (live)</td>
-            <td>Mafukua Nathan Jordy</td>
-        </tr>
-        <tr>
-            <td>100</td>
-            <td>-86</td>
-            <td><img src="images/xx.jpg" alt="MA DIVA" class="album-cover"></td>
-            <td>MA DIVA</td>
-            <td>Fally Ipupa & Sdm</td>
-        </tr>
-    </tbody>
-</table>
+                <tbody>
+                    <tr><td class="position">01</td><td class="up">▲ +2</td><td><img src="images/1.jpg" alt=""></td><td>Grand monde</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">02</td><td class="down">▼ -1</td><td><img src="images/2.jpg" alt=""></td><td>Oyo biso binza</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">03</td><td class="same">—</td><td><img src="images/3.jpg" alt=""></td><td>Auditorat diabo</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">04</td><td class="up">▲ +3</td><td><img src="images/4.jpg" alt=""></td><td>Bilolo</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">05</td><td class="down">▼ -2</td><td><img src="images/5.jpg" alt=""></td><td>Nde na tingamo</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">06</td><td class="up">▲ +1</td><td><img src="images/6.jpg" alt=""></td><td>Elok'oyo</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">07</td><td class="same">—</td><td><img src="images/7.jpg" alt=""></td><td>Likolo</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">08</td><td class="down">▼ -3</td><td><img src="images/8.jpg" alt=""></td><td>Fondili</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">09</td><td class="up">▲ +4</td><td><img src="images/9.jpg" alt=""></td><td>Bloqué</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">10</td><td class="same">—</td><td><img src="images/10.jpg" alt=""></td><td>Amour assassin</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">11</td><td class="down">▼ -2</td><td><img src="images/11.jpg" alt=""></td><td>Mayday</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">12</td><td class="up">▲ +2</td><td><img src="images/12.jpg" alt=""></td><td>Sweet life</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">13</td><td class="same">—</td><td><img src="images/13.jpg" alt=""></td><td>Na lingi yo</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">14</td><td class="down">▼ -1</td><td><img src="images/14.jpg" alt=""></td><td>Chérie</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">15</td><td class="up">▲ +5</td><td><img src="images/15.jpg" alt=""></td><td>Yo pe</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">16</td><td class="same">—</td><td><img src="images/16.jpg" alt=""></td><td>Kiname</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">17</td><td class="down">▼ -4</td><td><img src="images/17.jpg" alt=""></td><td>Mbok'Elengi</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">18</td><td class="up">▲ +1</td><td><img src="images/18.jpg" alt=""></td><td>Best</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">19</td><td class="same">—</td><td><img src="images/19.jpg" alt=""></td><td>Oza mwana</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">20</td><td class="down">▼ -2</td><td><img src="images/20.jpg" alt=""></td><td>Alliance</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">21</td><td class="up">▲ +3</td><td><img src="images/21.jpg" alt=""></td><td>Un coup</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">22</td><td class="same">—</td><td><img src="images/22.jpg" alt=""></td><td>Yo nani</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">23</td><td class="down">▼ -1</td><td><img src="images/23.jpg" alt=""></td><td>Faut pas</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">24</td><td class="up">▲ +2</td><td><img src="images/24.jpg" alt=""></td><td>Amore</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">25</td><td class="same">—</td><td><img src="images/25.jpg" alt=""></td><td>Love ya RS</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">26</td><td class="down">▼ -3</td><td><img src="images/26.jpg" alt=""></td><td> Nzambe</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">27</td><td class="up">▲ +1</td><td><img src="images/27.jpg" alt=""></td><td>Science fiction</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">28</td><td class="same">—</td><td><img src="images/28.jpg" alt=""></td><td>Mon amour</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">29</td><td class="down">▼ -2</td><td><img src="images/29.jpg" alt=""></td><td>Compliqué</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">30</td><td class="up">▲ +4</td><td><img src="images/30.jpg" alt=""></td><td>Juste une fois</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">31</td><td class="same">—</td><td><img src="images/31.jpg" alt=""></td><td>Love story</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">32</td><td class="down">▼ -1</td><td><img src="images/32.jpg" alt=""></td><td>Malembe</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">33</td><td class="up">▲ +2</td><td><img src="images/33.jpg" alt=""></td><td>Se yo</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">34</td><td class="same">—</td><td><img src="images/34.jpg" alt=""></td><td>Na ndenge</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">35</td><td class="down">▼ -3</td><td><img src="images/35.jpg" alt=""></td><td>Bolingo</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">36</td><td class="up">▲ +1</td><td><img src="images/36.jpg" alt=""></td><td>Tout doux</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">37</td><td class="same">—</td><td><img src="images/37.jpg" alt=""></td><td> Nzambe na ngai</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">38</td><td class="down">▼ -2</td><td><img src="images/38.jpg" alt=""></td><td>Obosana ngai</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">39</td><td class="up">▲ +3</td><td><img src="images/39.jpg" alt=""></td><td>Mayi</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">40</td><td class="same">—</td><td><img src="images/40.jpg" alt=""></td><td>Kitoko</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">41</td><td class="down">▼ -1</td><td><img src="images/41.jpg" alt=""></td><td>Na yebi</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">42</td><td class="up">▲ +2</td><td><img src="images/42.jpg" alt=""></td><td>Doucement</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">43</td><td class="same">—</td><td><img src="images/43.jpg" alt=""></td><td> Nzambe azali</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">44</td><td class="down">▼ -4</td><td><img src="images/44.jpg" alt=""></td><td>Je t'aime</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">45</td><td class="up">▲ +1</td><td><img src="images/45.jpg" alt=""></td><td>Amour vrai</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">46</td><td class="same">—</td><td><img src="images/46.jpg" alt=""></td><td> Nzambe malamu</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">47</td><td class="down">▼ -2</td><td><img src="images/47.jpg" alt=""></td><td>Na se ya motema</td><td>Gaz Mawete</td></tr>
+                    <tr><td class="position">48</td><td class="up">▲ +3</td><td><img src="images/48.jpg" alt=""></td><td>Merci</td><td>Fally Ipupa</td></tr>
+                    <tr><td class="position">49</td><td class="same">—</td><td><img src="images/49.jpg" alt=""></td><td>Bolingo na ngai</td><td>Innoss'B</td></tr>
+                    <tr><td class="position">50</td><td class="new">NEW</td><td><img src="images/50.jpg" alt=""></td><td>Nouvelle page</td><td>Gaz Mawete</td></tr>
+                </tbody>
 
-</div>
+            </table>
+        </div>
+
+        <p class="ranking-disclaimer">
+            Classement de démonstration : les données présentées sont fictives.
+        </p>
 
     </section>
 
 </main>
 
+<footer class="footer">
 
-<section class="bottom" id="7pytw9">
+    <div class="footer-content">
 
-    <p class="bottom-name">
-        INSTITUT MUSICAL CONGOLAIS
-    </p>
+        <div class="footer-brand">
 
-    <p class="bottom-motto">
-        Mesurer. Certifier. Valoriser.
-    </p>
+            <img src="images/logo-imc.png" alt="Logo IMC">
 
-    <p class="copyright">
-        © 2026 Institut Musical Congolais
-    </p>
+            <p>
+                Valoriser les performances qui façonnent
+                la musique congolaise.
+            </p>
 
-</section>
+            <strong>MESURER. CERTIFIER. VALORISER.</strong>
 
+        </div>
 
-<script src="script.js"></script>
+        <div class="footer-navigation">
+
+            <h3>Navigation</h3>
+
+            <a href="index.html">Accueil</a>
+            <a href="top-albums.html">Top Albums</a>
+            <a href="top-titres.html">Top Titres</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="a-propos.html">À propos</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <a href="mailto:institutmusicalcongolais@gmail.com">
+                Nous contacter
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Institut Musical Congolais.
+            Tous droits réservés.
+        </p>
+
+        <span>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</span>
+
+    </div>
+
+</footer>
+
+<script src="top.js"></script>
 
 </body>
-
 </html>

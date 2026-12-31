@@ -1,246 +1,94 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Institut Musical Congolais — IMC</title>
+    <meta name="description" content="Institut Musical Congolais - Mesurer, certifier et valoriser les performances musicales en République démocratique du Congo.">
 
-    <meta
-        name="description"
-        content="L'Institut Musical Congolais est une initiative privée et indépendante qui mesure et certifie les performances musicales en République démocratique du Congo."
-    >
+    <title>IMC | Institut Musical Congolais</title>
 
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="accueil.css">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- ==============================
-         EN-TÊTE
-    =============================== -->
+    <!-- NAVIGATION -->
 
     <header class="header">
 
-        <a
-            href="index.html"
-            class="logo-link"
-        >
-
-            <img
-                src="logo-imc.png"
-                alt="Institut Musical Congolais"
-                class="logo"
-            >
-
+        <a href="index.html" class="logo">
+            <img src="images/logo-imc.png" alt="Logo IMC">
         </a>
 
-        <button
-            class="menu-button"
-            id="menuButton"
-            type="button"
-            aria-expanded="false"
-            aria-controls="mainMenu"
-        >
-            MENU
-        </button>
+        <nav class="navigation" id="navigation">
 
-        <!-- MENU PRINCIPAL -->
+            <a href="index.html" class="active">Accueil</a>
 
-        <nav
-            class="main-menu"
-            id="mainMenu"
-        >
+            <a href="top-albums.html">Top Albums</a>
 
-            <a
-                href="index.html"
-                class="menu-link"
-            >
-                Accueil
-            </a>
+            <a href="top-titres.html">Top Titres</a>
 
-            <a
-                href="actualites.html"
-                class="menu-link"
-            >
-                Actualités IMC
-            </a>
+            <a href="certifications.html">Certifications</a>
 
-            <!-- LES TOPS -->
-
-            <button
-                class="menu-dropdown-button"
-                id="topsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les Tops IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="topsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-            <div
-                class="submenu"
-                id="topsSubmenu"
-            >
-
-                <a href="top-albums.html">
-                    Top Albums
-                </a>
-
-                <a href="top-titres.html">
-                    Top Titres
-                </a>
-
-                <a href="a-propos-tops.html">
-                    À propos des Tops IMC
-                </a>
-
-            </div>
-
-            <!-- CERTIFICATIONS -->
-
-            <button
-                class="menu-dropdown-button"
-                id="certificationsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les Certifications IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="certificationsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-            <div
-                class="submenu"
-                id="certificationsSubmenu"
-            >
-
-                <a href="certification.html">
-                    Certification IMC
-                </a>
-
-                <a href="certification-export-africa.html">
-                    Certification IMC Export Africa
-                </a>
-
-                <a href="certification-export-world.html">
-                    Certification IMC Export World
-                </a>
-
-            </div>
-
-            <!-- À PROPOS -->
-
-            <a
-                href="a-propos.html"
-                class="menu-link"
-            >
-                À propos de l'IMC
-            </a>
+            <a href="a-propos.html">À propos</a>
 
         </nav>
+
+        <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
     </header>
 
 
     <main>
 
-        <!-- ==============================
-             PRÉSENTATION
-        =============================== -->
+        <!-- SECTION HERO -->
 
-        <section class="presentation">
+        <section class="hero">
 
-            <p class="eyebrow">
-                INSTITUT MUSICAL CONGOLAIS
-            </p>
+            <div class="hero-content">
 
-            <h1>
-                Mesurer. Certifier. Valoriser.
-            </h1>
+                <span class="hero-label">
+                    INSTITUT MUSICAL CONGOLAIS
+                </span>
 
-            <p class="presentation-text">
+                <h1>
+                    La musique congolaise mérite d'être <span>mesurée.</span>
+                </h1>
 
-                L'IMC est une initiative privée et indépendante
-                qui mesure et certifie les performances musicales
-                en République démocratique du Congo.
-
-            </p>
-
-            <p class="mission">
-
-                Valoriser les performances qui façonnent
-                la musique congolaise.
-
-            </p>
-
-        </section>
-
-
-        <!-- ==============================
-             LES TOPS
-        =============================== -->
-
-        <section class="tops-section">
-
-            <div class="section-container">
-
-                <h2>
-                    LES TOPS IMC
-                </h2>
-
-                <p class="section-description">
-
-                    Découvrez les performances musicales les mieux
-                    classées en République démocratique du Congo.
-
+                <p>
+                    L'initiative indépendante qui mesure et valorise
+                    les performances musicales en République
+                    démocratique du Congo.
                 </p>
 
-                <div class="tops-buttons">
+                <div class="hero-signature">
+                    MESURER. CERTIFIER. VALORISER.
+                </div>
 
-                    <a
-                        href="top-albums.html"
-                        class="top-card top-albums"
-                    >
+                <a href="#classements" class="hero-button">
+                    Découvrir les classements
+                    <span>→</span>
+                </a>
 
-                        <span>
-                            TOP ALBUMS
-                        </span>
+            </div>
 
-                    </a>
+            <div class="hero-decoration">
 
-                    <a
-                        href="top-titres.html"
-                        class="top-card top-titres"
-                    >
+                <div class="hero-circle circle-one"></div>
+                <div class="hero-circle circle-two"></div>
 
-                        <span>
-                            TOP TITRES
-                        </span>
-
-                    </a>
-
+                <div class="hero-imc">
+                    IMC
                 </div>
 
             </div>
@@ -248,386 +96,152 @@
         </section>
 
 
-        <!-- ==============================
-             CERTIFICATIONS
-        =============================== -->
+        <!-- SECTION CLASSEMENTS -->
 
-        <section class="certifications-section">
+        <section class="rankings" id="classements">
 
-            <div class="section-container">
+            <div class="section-heading">
 
-                <h2>
-                    LES CERTIFICATIONS IMC
-                </h2>
+                <span>LES PERFORMANCES MUSICALES</span>
 
-                <p class="section-description">
+                <h2>Nos classements</h2>
 
-                    L'IMC délivre trois types de certifications
-                    musicales selon le territoire de performance
-                    pris en compte.
-
+                <p>
+                    Découvrez les performances qui façonnent
+                    la musique congolaise.
                 </p>
-
-                <div class="certification-buttons">
-
-                    <a
-                        href="certification.html"
-                        class="certification-card certification-imc"
-                    >
-
-                        CERTIFICATION IMC
-
-                    </a>
-
-                    <a
-                        href="certification-export-africa.html"
-                        class="certification-card certification-africa"
-                    >
-
-                        CERTIFICATION IMC EXPORT AFRICA
-
-                    </a>
-
-                    <a
-                        href="certification-export-world.html"
-                        class="certification-card certification-world"
-                    >
-
-                        CERTIFICATION IMC EXPORT WORLD
-
-                    </a>
-
-                </div>
 
             </div>
 
-        </section>
 
+            <div class="ranking-cards">
 
-        <!-- ==============================
-             SEUILS
-        =============================== -->
+                <!-- TOP ALBUMS -->
 
-        <section class="thresholds-section">
+                <a href="top-albums.html" class="ranking-card albums-card">
 
-            <div class="section-container">
+                    <div class="ranking-image">
+                        <img src="images/top-albums.jpg" alt="Top Albums">
+                    </div>
 
-                <h2>
-                    SEUILS DE CERTIFICATION
-                </h2>
+                    <div class="ranking-overlay">
 
-                <p class="section-description">
+                        <span>IMC CHARTS</span>
 
-                    Les certifications IMC sont déterminées selon
-                    une méthodologie fondée sur les performances
-                    musicales enregistrées sur les plateformes
-                    suivies par l'IMC.
+                        <h3>TOP ALBUMS</h3>
 
-                </p>
-
-                <div class="thresholds-grid">
-
-                    <!-- ALBUM -->
-
-                    <div class="threshold-card album-card">
-
-                        <h3>
-                            ALBUM
-                        </h3>
-
-                        <p class="conversion">
-                            1 500 IES = 1 IEV
-                        </p>
-
-                        <p class="definition">
-                            IEV — IMC ÉQUIVALENTS VENTES
-                        </p>
-
-                        <div class="threshold-list">
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    ARGENT
-                                </span>
-
-                                <strong>
-                                    2 500 IEV
-                                </strong>
-
-                            </div>
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    OR
-                                </span>
-
-                                <strong>
-                                    5 000 IEV
-                                </strong>
-
-                            </div>
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    PLATINE
-                                </span>
-
-                                <strong>
-                                    10 000 IEV
-                                </strong>
-
-                            </div>
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    DIAMANT
-                                </span>
-
-                                <strong>
-                                    50 000 IEV
-                                </strong>
-
-                            </div>
-
+                        <div class="ranking-link">
+                            Explorer le classement <span>→</span>
                         </div>
 
                     </div>
 
+                </a>
 
-                    <!-- SINGLE -->
 
-                    <div class="threshold-card single-card">
+                <!-- TOP TITRES -->
 
-                        <h3>
-                            SINGLE
-                        </h3>
+                <a href="top-titres.html" class="ranking-card titles-card">
 
-                        <p class="conversion">
-                            1 stream = 1 IES
-                        </p>
+                    <div class="ranking-image">
+                        <img src="images/top-titres.jpg" alt="Top Titres">
+                    </div>
 
-                        <p class="definition">
-                            IES — IMC ÉQUIVALENTS STREAMS
-                        </p>
+                    <div class="ranking-overlay">
 
-                        <div class="threshold-list">
+                        <span>IMC CHARTS</span>
 
-                            <div class="threshold-row">
+                        <h3>TOP TITRES</h3>
 
-                                <span>
-                                    OR
-                                </span>
-
-                                <strong>
-                                    750 000 IES
-                                </strong>
-
-                            </div>
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    PLATINE
-                                </span>
-
-                                <strong>
-                                    1 500 000 IES
-                                </strong>
-
-                            </div>
-
-                            <div class="threshold-row">
-
-                                <span>
-                                    DIAMANT
-                                </span>
-
-                                <strong>
-                                    7 500 000 IES
-                                </strong>
-
-                            </div>
-
+                        <div class="ranking-link">
+                            Explorer le classement <span>→</span>
                         </div>
 
                     </div>
 
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==============================
-             DERNIÈRE ACTUALITÉ
-        =============================== -->
-
-        <section class="latest-news-section">
-
-            <div class="section-container">
-
-                <h2>
-                    DERNIÈRE ACTUALITÉ
-                </h2>
-
-                <p class="section-description">
-
-                    Retrouvez la dernière actualité publiée
-                    par l'Institut Musical Congolais.
-
-                </p>
-
-                <article class="latest-news-card">
-
-                    <div class="latest-news-image">
-
-                        <img
-                            src="images/news-18sept2026.jpg"
-                            alt="Dernière actualité de l'IMC"
-                        >
-
-                    </div>
-
-                    <div class="latest-news-content">
-
-                        <p class="latest-news-date">
-                            ACTUALITÉS IMC
-                        </p>
-
-                        <h3>
-                            Retrouvez les dernières informations de l'IMC
-                        </h3>
-
-                        <p>
-
-                            Découvrez les dernières informations,
-                            annonces et évolutions de l'Institut Musical
-                            Congolais.
-
-                        </p>
-
-                        <a
-                            href="actualites.html"
-                            class="latest-news-button"
-                        >
-
-                            LIRE L'ACTUALITÉ
-
-                        </a>
-
-                    </div>
-
-                </article>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==============================
-             PARTENAIRES ET AFFILIÉS
-        =============================== -->
-
-        <section class="partners-section">
-
-            <div class="section-container">
-
-                <h2>
-                    NOS PARTENAIRES
-                </h2>
-
-                <p class="section-description">
-
-                    L'IMC remercie ses partenaires pour leur
-                    contribution au développement et à la visibilité
-                    de la mesure des performances musicales en RDC.
-
-                </p>
-
-                <div class="partner-logos">
-
-                    <!-- MUSIC METRICS RDC -->
-
-                    <div class="partner-card">
-
-                        <img
-                            src="images/music-metrics-rdc.png"
-                            alt="Music Metrics RDC"
-                            class="partner-logo"
-                        >
-
-                    </div>
-
-                </div>
-
-                <div class="partner-buttons">
-
-                    <a
-                        href="partenaires.html"
-                        class="partner-button"
-                    >
-
-                        DEVENIR PARTENAIRE
-
-                    </a>
-
-                    <a
-                        href="affiliation.html"
-                        class="affiliate-button"
-                    >
-
-                        PROGRAMME D'AFFILIATION
-
-                    </a>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- ==============================
-             CONTACT
-        =============================== -->
-
-        <section class="contact-section">
-
-            <div class="section-container">
-
-                <h2>
-                    CONTACTER L'IMC
-                </h2>
-
-                <p class="contact-text">
-
-                    Pour toute demande d'information, de certification
-                    ou de partenariat, contactez l'Institut Musical Congolais.
-
-                </p>
-
-                <a
-                    href="mailto:institutmusicalcongolais@gmail.com"
-                    class="email"
-                >
-
-                    institutmusicalcongolais@gmail.com
-
                 </a>
 
-                <a
-                    href="contact.html"
-                    class="contact-button"
-                >
+            </div>
 
-                    NOUS CONTACTER
+        </section>
 
-                </a>
+
+        <!-- SECTION CERTIFICATIONS -->
+
+        <section class="certifications">
+
+            <div class="certification-content">
+
+                <span class="section-label">
+                    LA RECONNAISSANCE DES PERFORMANCES
+                </span>
+
+                <h2>
+                    Chaque performance mérite sa reconnaissance.
+                </h2>
+
+                <p>
+                    Découvrez le système de certification musicale
+                    de l'Institut Musical Congolais.
+                </p>
+
+            </div>
+
+
+            <a href="certifications.html"
+               class="vinyl-link"
+               aria-label="Découvrir les certifications IMC">
+
+                <div class="vinyl">
+
+                    <div class="vinyl-grooves"></div>
+
+                    <div class="vinyl-center">
+
+                        <strong>IMC</strong>
+
+                        <span>CERTIFICATIONS</span>
+
+                    </div>
+
+                </div>
+
+            </a>
+
+        </section>
+
+
+        <!-- ACTUALITÉS -->
+
+        <section class="news">
+
+            <div class="section-heading">
+
+                <span>RESTEZ INFORMÉS</span>
+
+                <h2>Actualités & Communications</h2>
+
+                <p>
+                    Les informations et annonces officielles de l'IMC.
+                </p>
+
+            </div>
+
+            <div class="news-placeholder">
+    <img
+        src="images/actualite-1.jpg"
+        alt="Dernière actualité de l'IMC"
+        class="news-image"
+    ><div class="news-info">
+    <span class="news-date">5 JANVIER 2027</span>
+    <h3>L'IMC ANNONCE LA REPRISE DE SES ACTIVITÉS, AVEC LE RETOUR DES CLASSEMENTS IMC</h3>
+    <p>
+        Les Classements IMC retrouveront leur place au cœur des activités de l'Institut. À travers ces classements, l'IMC entend proposer un regard structuré sur les performances musicales...
+    </p>
+    <a href="actualite.html" class="news-button">
+        Lire la suite →
+    </a>
+</div>
 
             </div>
 
@@ -636,28 +250,67 @@
     </main>
 
 
-    <!-- ==============================
-         TOUT EN BAS
-    =============================== -->
+    <!-- FOOTER -->
 
-    <section class="bottom">
+    <footer class="footer">
 
-        <p class="bottom-name">
-            INSTITUT MUSICAL CONGOLAIS
-        </p>
+        <div class="footer-content">
 
-        <p class="bottom-motto">
-            Mesurer. Certifier. Valoriser.
-        </p>
+            <div class="footer-brand">
 
-        <p class="copyright">
-            © 2026 Institut Musical Congolais
-        </p>
+                <img src="images/logo-imc.png" alt="Logo IMC">
 
-    </section>
+                <p>
+                    Valoriser les performances qui façonnent
+                    la musique congolaise.
+                </p>
+
+                <strong>MESURER. CERTIFIER. VALORISER.</strong>
+
+            </div>
 
 
-    <script src="script.js"></script>
+            <div class="footer-navigation">
+
+                <h3>Navigation</h3>
+
+                <a href="index.html">Accueil</a>
+                <a href="top-albums.html">Top Albums</a>
+                <a href="top-titres.html">Top Titres</a>
+                <a href="certifications.html">Certifications</a>
+                <a href="a-propos.html">À propos</a>
+
+            </div>
+
+
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <a href="contact.html">
+                    Nous contacter
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 Institut Musical Congolais.
+                Tous droits réservés.
+            </p>
+
+            <span>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</span>
+
+        </div>
+
+    </footer>
+
+
+    <script src="accueil.js"></script>
 
 </body>
 </html>

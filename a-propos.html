@@ -1,372 +1,191 @@
-<!DOCTYPE html>
-<html lang="fr">
-
+<!DOCTYPE html><html lang="fr">
 <head>
-
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>À propos | Institut Musical Congolais</title>
 
-    <meta
-        name="viewport"
-        content="width=device-width, initial-scale=1.0"
-    >
+<meta name="description" content="Découvrez l'Institut Musical Congolais, sa mission, son fonctionnement, son approche et sa vision pour la musique congolaise.">
 
-    <title>
-        A PROPOS DE L'IMC | Institut Musical Congolais
-    </title>
+<link rel="stylesheet" href="a-propos.css">
 
-    <meta
-        name="description"
-        content="Découvrez l'Institut Musical Congolais, sa mission, son fonctionnement, son approche et sa vision pour la musique congolaise."
-    >
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-    <link
-        rel="icon"
-        type="image/png"
-        href="logo-imc.png"
-    >
+</head><body><!-- HEADER -->
 
-    <link
-        rel="stylesheet"
-        href="style.css"
-    >
+<header class="header">
 
-</head>
+    <a href="index.html" class="logo">
+        <img src="images/logo-imc.png" alt="Logo IMC">
+    </a>
 
+    <nav class="navigation" id="navigation">
+        <a href="index.html">Accueil</a>
+        <a href="top-albums.html">Top Albums</a>
+        <a href="top-titres.html">Top Titres</a>
+        <a href="certifications.html">Certifications</a>
+        <a href="a-propos.html" class="active">À propos</a>
+    </nav>
 
-<body>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Ouvrir le menu">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
 
+</header>
 
-    <!-- =========================
-         EN-TÊTE
-    ========================== -->
-
-    <header class="site-header">
-
-        <div class="header-inner">
-
-            <a
-                href="index.html"
-                class="logo"
-            >
-
-                <img
-                    src="logo-imc.png"
-                    alt="Institut Musical Congolais - IMC"
-                >
-
-            </a>
-
-
-            <button
-                class="menu-btn"
-                id="menuButton"
-                type="button"
-                aria-label="Ouvrir le menu"
-                aria-expanded="false"
-            >
-
-                ☰
-
-            </button>
-
-        </div>
-
-
-        <!-- =========================
-             MENU PRINCIPAL
-        ========================== -->
-
-        <nav
-            class="main-menu"
-            id="mainMenu"
-        >
-
-
-            <!-- ACCUEIL -->
-
-            <a
-                href="index.html"
-                class="menu-link"
-            >
-
-                Accueil
-
-            </a>
-            
-            <a
-                href="actualites.html"
-                class="menu-link"
-            >
-                Actualités IMC
-            </a>
-
-
-
-            <!-- =========================
-                 LES TOPS IMC
-            ========================== -->
-
-            <button
-                class="menu-dropdown-button"
-                id="topsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les Tops IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="topsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-
-            <div
-                class="submenu"
-                id="topsSubmenu"
-            >
-
-                <a href="top-albums.html">
-                    Top Albums
-                </a>
-
-                <a href="top-titres.html">
-                    Top Titres
-                </a>
-
-                <a href="a-propos-tops.html">
-                    À propos des Tops IMC
-                </a>
-
-            </div>
-
-
-
-            <!-- =========================
-                 LES CERTIFICATIONS IMC
-            ========================== -->
-
-            <button
-                class="menu-dropdown-button"
-                id="certificationsButton"
-                type="button"
-                aria-expanded="false"
-            >
-
-                <span>
-                    Les certifications IMC
-                </span>
-
-                <span
-                    class="arrow"
-                    id="certificationsArrow"
-                >
-                    ⌄
-                </span>
-
-            </button>
-
-
-            <div
-                class="submenu"
-                id="certificationsSubmenu"
-            >
-
-                <a href="certification.html">
-                    Certification IMC
-                </a>
-
-                <a href="certification-export-africa.html">
-                    Certification IMC Export Africa
-                </a>
-
-                <a href="certification-export-world.html">
-                    Certification IMC Export World
-                </a>
-
-            </div>
-
-
-
-            <!-- À PROPOS -->
-
-            <a
-                href="mentions-legales.html"
-                class="menu-link"
-            >
-
-                Mentions Légales
-
-            </a>
-
-
-        </nav>
-
-    </header>
-
-
-
-<!-- =====================================================
-     CONTENU PRINCIPAL
-====================================================== -->
 
 <main>
 
-
-    <!-- INTRODUCTION -->
+    <!-- HERO -->
 
     <section class="about-hero">
 
-        <p class="section-label">
-            À PROPOS
-        </p>
+        <div class="hero-content reveal">
 
-        <h1>
-            Comprendre notre mission,
-            notre fonctionnement et notre vision.
-        </h1>
+            <span class="hero-label">INSTITUT MUSICAL CONGOLAIS</span>
 
-        <p>
-            L'Institut Musical Congolais est une initiative privée
-            et indépendante dédiée à la mesure et à la certification
-            des performances musicales en République démocratique du Congo.
-        </p>
+            <h1>
+                Comprendre notre mission,
+                notre fonctionnement et
+                <span>notre vision.</span>
+            </h1>
+
+            <p>
+                L'Institut Musical Congolais est une initiative privée
+                et indépendante dédiée à la mesure et à la certification
+                des performances musicales en République démocratique du Congo.
+            </p>
+
+            <div class="hero-signature">
+                MESURER. CERTIFIER. VALORISER.
+            </div>
+
+        </div>
+
+        <div class="hero-decoration">
+            <div class="hero-circle circle-one"></div>
+            <div class="hero-circle circle-two"></div>
+            <div class="hero-imc">IMC</div>
+        </div>
+
+        <a href="#qui-sommes-nous" class="scroll-indicator">
+            <span></span>
+            DÉCOUVRIR L'IMC
+        </a>
 
     </section>
-
 
 
     <!-- QUI SOMMES-NOUS -->
 
-    <section class="about-section">
+    <section class="about-section" id="qui-sommes-nous">
 
-        <p class="section-label">
-            QUI SOMMES-NOUS ?
-        </p>
+        <div class="section-heading reveal">
+            <span class="section-label">QUI SOMMES-NOUS ?</span>
 
-        <h2>
-            Une initiative indépendante au service
-            de la musique congolaise
-        </h2>
+            <h2>
+                Une initiative indépendante au service
+                de la musique congolaise
+            </h2>
+        </div>
 
-        <p>
-            L'Institut Musical Congolais est une initiative privée
-            et indépendante qui mesure et certifie les performances
-            musicales en République démocratique du Congo.
-        </p>
+        <div class="about-text reveal">
+            <p>
+                L'Institut Musical Congolais est une initiative privée
+                et indépendante qui mesure et certifie les performances
+                musicales en République démocratique du Congo.
+            </p>
 
-        <p>
-            À travers ses classements, ses certifications et ses
-            différents dispositifs de suivi, l'Institut contribue
-            à mieux mesurer les performances des œuvres musicales
-            et à leur donner une reconnaissance fondée sur des données.
-        </p>
+            <p>
+                À travers ses classements, ses certifications et ses
+                différents dispositifs de suivi, l'Institut contribue
+                à mieux mesurer les performances des œuvres musicales
+                et à leur donner une reconnaissance fondée sur des données.
+            </p>
 
-        <p>
-            Son activité repose sur une approche indépendante,
-            méthodologique et orientée vers la reconnaissance
-            des performances réellement enregistrées.
-        </p>
+            <p>
+                Son activité repose sur une approche indépendante,
+                méthodologique et orientée vers la reconnaissance
+                des performances réellement enregistrées.
+            </p>
+        </div>
+
+        <div class="about-highlight reveal">
+            <span>NOTRE ENGAGEMENT</span>
+            <strong>Valoriser les performances qui façonnent la musique congolaise.</strong>
+        </div>
 
     </section>
-
 
 
     <!-- MISSION -->
 
     <section class="about-section mission-section">
 
-        <p class="section-label">
-            NOTRE MISSION
-        </p>
-
-        <h2>
-            Mesurer. Certifier. Valoriser.
-        </h2>
-
+        <div class="section-heading reveal">
+            <span class="section-label">NOTRE MISSION</span>
+            <h2>Mesurer. Certifier. Valoriser.</h2>
+        </div>
 
         <div class="mission-grid">
 
-
-            <article class="mission-card">
-
-                <h3>
-                    Mesurer
-                </h3>
-
+            <article class="mission-card reveal">
+                <span class="card-number">01</span>
+                <div class="card-icon">↗</div>
+                <h3>Mesurer</h3>
                 <p>
                     Analyser les performances musicales à partir
                     de données provenant des plateformes prises
                     en compte dans nos différentes méthodologies.
                 </p>
-
             </article>
 
-
-
-            <article class="mission-card">
-
-                <h3>
-                    Certifier
-                </h3>
-
+            <article class="mission-card reveal">
+                <span class="card-number">02</span>
+                <div class="card-icon">✓</div>
+                <h3>Certifier</h3>
                 <p>
                     Reconnaître les œuvres qui atteignent les seuils
                     de performance définis par les règles de certification.
                 </p>
-
             </article>
 
-
-
-            <article class="mission-card">
-
-                <h3>
-                    Valoriser
-                </h3>
-
+            <article class="mission-card reveal">
+                <span class="card-number">03</span>
+                <div class="card-icon">★</div>
+                <h3>Valoriser</h3>
                 <p>
                     Donner une reconnaissance supplémentaire aux
                     artistes et aux œuvres qui se distinguent par
                     leurs performances.
                 </p>
-
             </article>
-
 
         </div>
 
     </section>
 
 
-
-    <!-- CE QUE NOUS FAISONS -->
+    <!-- ACTIVITÉS -->
 
     <section class="about-section">
 
-        <p class="section-label">
-            NOS ACTIVITÉS
-        </p>
-
-        <h2>
-            Ce que nous faisons
-        </h2>
-
+        <div class="section-heading reveal">
+            <span class="section-label">NOS ACTIVITÉS</span>
+            <h2>Ce que nous faisons</h2>
+        </div>
 
         <div class="activity-grid">
 
+            <article class="activity-card reveal">
+                <div class="activity-top">
+                    <span>01</span>
+                    <div class="activity-symbol">♫</div>
+                </div>
 
-            <article class="activity-card">
-
-                <h3>
-                    Les classements
-                </h3>
+                <h3>Les classements</h3>
 
                 <p>
                     Les Tops permettent de suivre les œuvres musicales
@@ -375,18 +194,18 @@
                 </p>
 
                 <a href="top-albums.html">
-                    Découvrir les Tops
+                    Découvrir les Tops <span>→</span>
                 </a>
-
             </article>
 
 
+            <article class="activity-card reveal">
+                <div class="activity-top">
+                    <span>02</span>
+                    <div class="activity-symbol">🏆</div>
+                </div>
 
-            <article class="activity-card">
-
-                <h3>
-                    Les certifications
-                </h3>
+                <h3>Les certifications</h3>
 
                 <p>
                     Les certifications reconnaissent différents niveaux
@@ -394,337 +213,310 @@
                     selon une méthodologie définie.
                 </p>
 
-                <a href="certification.html">
-                    Découvrir les certifications
+                <a href="certifications.html">
+                    Découvrir les certifications <span>→</span>
                 </a>
-
             </article>
 
 
+            <article class="activity-card reveal">
+                <div class="activity-top">
+                    <span>03</span>
+                    <div class="activity-symbol">◉</div>
+                </div>
 
-            <article class="activity-card">
-
-                <h3>
-                    Le suivi des performances
-                </h3>
+                <h3>Le suivi des performances</h3>
 
                 <p>
                     Le suivi des données permet d'observer l'évolution
                     des performances musicales et d'assurer un meilleur
                     contrôle lors des procédures de certification.
                 </p>
-
             </article>
-
 
         </div>
 
     </section>
 
 
-
-    <!-- NOTRE APPROCHE -->
+    <!-- APPROCHE -->
 
     <section class="about-section approach-section">
 
-        <p class="section-label">
-            NOTRE APPROCHE
-        </p>
+        <div class="section-heading reveal">
+            <span class="section-label">NOTRE APPROCHE</span>
+            <h2>Une reconnaissance fondée sur la performance</h2>
+        </div>
 
-        <h2>
-            Une reconnaissance fondée sur la performance
-        </h2>
-
-        <p>
+        <p class="approach-intro reveal">
             La mesure des performances musicales nécessite des règles
             clairement définies et une méthodologie cohérente.
             L'Institut établit ainsi des critères permettant de mesurer,
             comparer et reconnaître les performances des œuvres musicales.
         </p>
 
-
         <div class="principles-grid">
 
-
-            <div class="principle">
-
-                <strong>
-                    Indépendance
-                </strong>
-
+            <div class="principle reveal">
+                <span class="principle-icon">01</span>
+                <strong>Indépendance</strong>
                 <span>
                     Une démarche indépendante dans l'analyse
                     des performances.
                 </span>
-
             </div>
 
-
-
-            <div class="principle">
-
-                <strong>
-                    Transparence
-                </strong>
-
+            <div class="principle reveal">
+                <span class="principle-icon">02</span>
+                <strong>Transparence</strong>
                 <span>
                     Des méthodologies publiées et accessibles.
                 </span>
-
             </div>
 
-
-
-            <div class="principle">
-
-                <strong>
-                    Vérification
-                </strong>
-
+            <div class="principle reveal">
+                <span class="principle-icon">03</span>
+                <strong>Vérification</strong>
                 <span>
                     Des données pouvant faire l'objet de contrôles.
                 </span>
-
             </div>
 
-
-
-            <div class="principle">
-
-                <strong>
-                    Régularité
-                </strong>
-
+            <div class="principle reveal">
+                <span class="principle-icon">04</span>
+                <strong>Régularité</strong>
                 <span>
                     Un suivi régulier des performances musicales.
                 </span>
-
             </div>
-
 
         </div>
 
     </section>
 
 
+    <!-- PÉRIMÈTRE -->
 
-    <!-- NOTRE PÉRIMÈTRE -->
+    <section class="about-section scope-section">
 
-    <section class="about-section">
+        <div class="scope-content reveal">
+            <span class="section-label">NOTRE PÉRIMÈTRE</span>
 
-        <p class="section-label">
-            NOTRE PÉRIMÈTRE
-        </p>
+            <h2>
+                La musique congolaise au cœur de notre action
+            </h2>
 
-        <h2>
-            La musique congolaise au cœur de notre action
-        </h2>
+            <p>
+                L'Institut concentre son activité sur la mesure des
+                performances musicales enregistrées en République
+                démocratique du Congo.
+            </p>
 
-        <p>
-            L'Institut concentre son activité sur la mesure des
-            performances musicales enregistrées en République
-            démocratique du Congo.
-        </p>
+            <p>
+                Les dispositifs d'export permettent également de reconnaître
+                les performances significatives réalisées par des artistes
+                congolais évoluant en RDC au-delà du marché congolais,
+                notamment à l'échelle africaine et internationale.
+            </p>
+        </div>
 
-        <p>
-            Les dispositifs d'export permettent également de reconnaître
-            les performances significatives réalisées par des artistes
-            congolais évoluant en RDC au-delà du marché congolais,
-            notamment à l'échelle africaine et internationale.
-        </p>
+        <div class="scope-visual reveal">
+            <div class="scope-circle">
+                <span>IMC</span>
+                <small>RDC</small>
+            </div>
+            <div class="scope-ring ring-one"></div>
+            <div class="scope-ring ring-two"></div>
+        </div>
 
     </section>
 
 
-
-    <!-- NOTRE VISION -->
+    <!-- VISION -->
 
     <section class="about-section vision-section">
 
-        <p class="section-label">
-            NOTRE VISION
-        </p>
+        <div class="vision-content reveal">
 
-        <h2>
-            Construire une référence durable
-            pour la musique congolaise
-        </h2>
+            <span class="section-label">NOTRE VISION</span>
 
-        <p>
-            Notre ambition est de contribuer à une meilleure
-            reconnaissance des performances musicales congolaises
-            grâce à des données, des classements et des certifications
-            structurés.
-        </p>
+            <h2>
+                Construire une référence durable
+                pour la musique congolaise
+            </h2>
 
-        <p>
-            À long terme, l'objectif est de participer à la structuration
-            de l'industrie musicale congolaise en mettant davantage
-            en évidence les performances qui façonnent son évolution.
-        </p>
+            <p>
+                Notre ambition est de contribuer à une meilleure
+                reconnaissance des performances musicales congolaises
+                grâce à des données, des classements et des certifications
+                structurés.
+            </p>
+
+            <p>
+                À long terme, l'objectif est de participer à la structuration
+                de l'industrie musicale congolaise en mettant davantage
+                en évidence les performances qui façonnent son évolution.
+            </p>
+
+        </div>
+
+        <div class="vision-mark reveal">
+            <span>IMC</span>
+            <strong>UNE RÉFÉRENCE POUR DEMAIN</strong>
+        </div>
 
     </section>
-
 
 
     <!-- PARTENAIRES -->
 
     <section class="about-section partners-section">
 
-        <p class="section-label">
-            NOS PARTENAIRES
-        </p>
+        <div class="section-heading reveal">
+            <span class="section-label">NOS PARTENAIRES</span>
 
-        <h2>
-            Construire avec ceux qui partagent notre vision
-        </h2>
+            <h2>
+                Construire avec ceux qui partagent notre vision
+            </h2>
 
-        <p>
-            Le développement de nos activités repose également
-            sur des collaborations avec des acteurs de l'industrie
-            musicale, des médias et d'autres partenaires.
-        </p>
+            <p>
+                Le développement de nos activités repose également
+                sur des collaborations avec des acteurs de l'industrie
+                musicale, des médias et d'autres partenaires.
+            </p>
+        </div>
 
-
-        <div class="partners-logos">
-
-            <!--
-                Les logos des partenaires pourront être ajoutés ici.
-            -->
-
+        <div class="partners-logos reveal">
+            <!-- Les logos des partenaires pourront être ajoutés ici. -->
         </div>
 
     </section>
 
 
-
-    <!-- QUELQUES CHIFFRES -->
+    <!-- CHIFFRES -->
 
     <section class="about-section numbers-section">
 
-        <p class="section-label">
-            L'INSTITUT EN QUELQUES CHIFFRES
-        </p>
-
+        <div class="section-heading reveal">
+            <span class="section-label">L'INSTITUT EN QUELQUES CHIFFRES</span>
+        </div>
 
         <div class="numbers-grid">
 
-
-            <div class="number-card">
-
-                <strong>
-                    2026
-                </strong>
-
-                <span>
-                    Année de lancement
-                </span>
-
+            <div class="number-card reveal">
+                <strong>2026</strong>
+                <span>Année de lancement</span>
             </div>
 
-
-
-            <div class="number-card">
-
-                <strong>
-                    Top 100
-                </strong>
-
-                <span>
-                    Classements principaux
-                </span>
-
+            <div class="number-card reveal">
+                <strong>Top 100</strong>
+                <span>Classements principaux</span>
             </div>
 
-
-
-            <div class="number-card">
-
-                <strong>
-                    3
-                </strong>
-
-                <span>
-                    grandes catégories de certification
-                </span>
-
+            <div class="number-card reveal">
+                <strong>3</strong>
+                <span>grandes catégories de certification</span>
             </div>
-
 
         </div>
 
     </section>
-
 
 
     <!-- CONTACT -->
 
     <section class="about-section contact-section">
 
-        <p class="section-label">
-            CONTACT
-        </p>
+        <div class="contact-box reveal">
 
-        <h2>
-            Une question, une proposition ou
-            un projet de collaboration ?
-        </h2>
+            <span class="section-label">CONTACT</span>
 
-        <p>
-            Pour toute demande d'information, de collaboration
-            ou de partenariat, vous pouvez nous contacter directement.
-        </p>
+            <h2>
+                Une question, une proposition ou
+                un projet de collaboration ?
+            </h2>
 
+            <p>
+                Pour toute demande d'information, de collaboration
+                ou de partenariat, vous pouvez nous contacter directement.
+            </p>
 
-        <a
-            href="contact.html"
-            class="about-button"
-        >
-            Nous contacter
-        </a>
+            <div class="contact-buttons">
 
+                <a href="contact.html" class="about-button">
+                    Nous contacter <span>→</span>
+                </a>
 
-        <a
-            href="mentions-legales.html"
-            class="about-button secondary"
-        >
-            Mentions légales
-        </a>
+                <a href="mentions-legales.html" class="about-button secondary">
+                    Mentions légales
+                </a>
+
+            </div>
+
+        </div>
 
     </section>
-
 
 </main>
 
 
+<!-- FOOTER -->
 
-<!-- =====================================================
-     BAS DE PAGE
-====================================================== -->
+<footer class="footer">
 
-<section class="site-bottom">
+    <div class="footer-content">
 
-    <h2>
-        INSTITUT MUSICAL CONGOLAIS
-    </h2>
+        <div class="footer-brand">
 
-    <p>
-        Mesurer. Certifier. Valoriser.
-    </p>
+            <img src="images/logo-imc.png" alt="Logo IMC">
 
-    <p>
-        © 2026 Institut Musical Congolais
-    </p>
+            <p>
+                Valoriser les performances qui façonnent
+                la musique congolaise.
+            </p>
 
-</section>
+            <strong>MESURER. CERTIFIER. VALORISER.</strong>
 
+        </div>
 
+        <div class="footer-navigation">
 
-<!-- =====================================================
-     SCRIPT
-====================================================== -->
+            <h3>Navigation</h3>
 
-<script src="script.js"></script>
+            <a href="index.html">Accueil</a>
+            <a href="top-albums.html">Top Albums</a>
+            <a href="top-titres.html">Top Titres</a>
+            <a href="certifications.html">Certifications</a>
+            <a href="a-propos.html">À propos</a>
+
+        </div>
+
+        <div class="footer-contact">
+
+            <h3>Contact</h3>
+
+            <a href="mailto:institutmusicalcongolais@gmail.com">
+                Nous contacter
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Institut Musical Congolais.
+            Tous droits réservés.
+        </p>
+
+        <span>RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</span>
+
+    </div>
+
+</footer>
+
+<script src="a-propos.js"></script>
 
 </body>
 </html>
